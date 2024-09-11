@@ -10,5 +10,5 @@ VMWare Esxi widows10 설치
 
    <img src="https://github.com/user-attachments/assets/4f8ed0ae-5f0d-497c-b1fc-cbe57d1f1b07" width="477" height="280">
 
+    <img src="https://github.com/user-attachments/assets/9692f1ae-ef89-4f39-b64c-ba479208f76b" width="477" height="280"><br> 
 
-![image]()
