@@ -10,6 +10,6 @@
    -확인을 누른다.<br>
    <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="400" height="357">
 
-   <img src="https://github.com/user-attachments/assets/f2b7a5f2-16c3-485d-b7c9-c85c2be2816e" width="445" height="377">
+   <img src="https://github.com/user-attachments/assets/f2b7a5f2-16c3-485d-b7c9-c85c2be2816e" width="445" height="377"><br>
 
    <img src="https://github.com/user-attachments/assets/7d8bbf08-e4c4-4fc9-8b22-840b0ea4777a" width="445" height="377">
