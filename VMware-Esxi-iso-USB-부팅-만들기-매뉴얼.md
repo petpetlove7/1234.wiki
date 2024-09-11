@@ -8,4 +8,4 @@
    <img src="https://github.com/user-attachments/assets/1978c13c-2695-49b5-ac3e-ef343aac03f5" width="370" height="270">
 
    -확인을 누른다.<br>
-   <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="300" height="265">
+   <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="355" height="255">
