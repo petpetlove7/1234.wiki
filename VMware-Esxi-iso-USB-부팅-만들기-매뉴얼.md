@@ -9,3 +9,8 @@
 
    -확인을 누른다.<br>
    <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="355" height="255">
+
+
+   <img src="https://github.com/user-attachments/assets/bacbdf55-76b2-432c-a9db-6aefa836b329" width="355" height="255">
+
+
