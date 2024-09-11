@@ -5,4 +5,6 @@
    <img src="https://github.com/user-attachments/assets/00ddee7f-46e9-4518-81e2-eb045c6fd3ab" width="370" height="270">
 
    -시작 누르면 된다.<br>
-   <img src="https://github.com/user-attachments/assets/00ddee7f-46e9-4518-81e2-eb045c6fd3ab" width="370" height="270">
+   <img src="https://github.com/user-attachments/assets/1978c13c-2695-49b5-ac3e-ef343aac03f5" width="370" height="270">
+
+
