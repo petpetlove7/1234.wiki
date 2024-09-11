@@ -8,7 +8,7 @@
    -시작 누르면 된다.<br>
    <img src="https://github.com/user-attachments/assets/1978c13c-2695-49b5-ac3e-ef343aac03f5" width="370" height="270">
 
-   -경고창이 뜯고 나서 확인하고 누른다.<br>
+   -경고창이 뜯면 확인하고 누른다.<br>
    <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="349" height="340">
 
    <img src="https://github.com/user-attachments/assets/f2b7a5f2-16c3-485d-b7c9-c85c2be2816e" width="445" height="377"><br>
