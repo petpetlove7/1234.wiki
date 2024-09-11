@@ -1,4 +1,5 @@
 1. https://www.microsoft.com/ko-kr/software-download/windows10?msockid=326a641a5ab96ab21bee704c5b916b38<br>
-   -  윈도우 10 다운로드를 한다.<br>
+   -  Widows 10 다운로드를 한다.<br>
       <img src="https://github.com/user-attachments/assets/4dfdfe88-c143-428e-b327-74811ad400f1" width="300" height="200">
-   -  윈도우 10 다운로드를 한다.<br>
+   -  USB PC 삽입을 한다.<br>
+   -  다운로드 열기를 누른다.
