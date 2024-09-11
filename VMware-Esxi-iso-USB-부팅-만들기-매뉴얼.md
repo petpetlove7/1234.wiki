@@ -14,7 +14,7 @@
    -드라이버 속성 창에서 상태에 보고 나서 기다려 주면 된다.<br>
    <img src="https://github.com/user-attachments/assets/f2b7a5f2-16c3-485d-b7c9-c85c2be2816e" width="445" height="377"><br>
 
-   -드라이브 속성에서 boot with efi instead of bios를 체크를 한다.<br>
+   -virtual machine setting options 클릭 하고 나서, boot with efi instead of bios를 체크를 한다.<br>
    <img src="https://github.com/user-attachments/assets/75004cef-ccf4-4eb4-bdab-fa33b53548b2" width="445" height="377"><br>
 
    -경고창이 뜯면 확인하고 누른다.<br>
