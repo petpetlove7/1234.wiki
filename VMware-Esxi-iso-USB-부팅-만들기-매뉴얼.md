@@ -11,8 +11,11 @@
    -경고창이 뜯면 확인하고 누른다.<br>
    <img src="https://github.com/user-attachments/assets/9dfddade-d657-43b7-aed9-50cda5a787ff" width="349" height="340">
 
+   -경고창이 뜯면 확인하고 누른다.<br>
    <img src="https://github.com/user-attachments/assets/f2b7a5f2-16c3-485d-b7c9-c85c2be2816e" width="445" height="377"><br>
 
+   -경고창이 뜯면 확인하고 누른다.<br>
    <img src="https://github.com/user-attachments/assets/75004cef-ccf4-4eb4-bdab-fa33b53548b2" width="445" height="377"><br>
 
+   -경고창이 뜯면 확인하고 누른다.<br>
    <img src="https://github.com/user-attachments/assets/476ee407-b790-4642-b2c5-9a95d16fa51b" width="400" height="357">
