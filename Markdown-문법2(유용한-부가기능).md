@@ -12,9 +12,9 @@ Markdown 문법2(유용한 부가기능) chapter에서 배울 것들은 위의 �
 > - 정렬이 필요한 경우, 콜론(:) 기호를 구분선(---) 왼쪽, 오른쪽, 양쪽에 배치한다.
 
 - [2단계] 수식 : 수학, 논문분석 등에 사용<br>
- f(x)= if x < x_{min} : (x/x_{min})^a$$  
+ f(x)= if x < x_{min} : (x/x_{min})^a  
  otherwise : 0  
  P(w)=U(x/2)(7/5)/Z  
  p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dz  
- x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)<br>
- x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)
+ x = argmaxk((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)<br>
+ x = argmaxk((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)
