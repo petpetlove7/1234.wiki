@@ -22,7 +22,8 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 
 > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예저와 같이 자유롭게 사용할 수 있다.
 > - 수식 표현에 제한이 있는 경우, mathjax javaseript를 include하여 사용한다.
->  ``` script type="text/javascript"
+>  ```
+>      script type="text/javascript"
 >       src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML">
 >        </script>
 >   ```
