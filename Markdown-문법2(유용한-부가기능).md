@@ -29,5 +29,8 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 > - 몇 가지를 예를 들자면, 수식은 $$으로 둘러쌓여야 하고 (),{}으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
 
-
-
+> ```javascript
+>     function test() {
+>     console.log("look ma', no spaces");
+>       }
+>  ```
