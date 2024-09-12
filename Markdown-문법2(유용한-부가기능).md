@@ -30,7 +30,7 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 > - 표현형식은 latex 표기법과 동일하다.
 > - 몇 가지를 예를 들자면, 수식은 $$으로 둘러쌓여야 하고 (),{}으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
-- [3단계] __코드 블록(Code Block)__ : 소스코드, 외부 인용자료 블록처리 등에 사용
+- __[3단계] 코드 블록(Code Block) : 소스코드, 외부 인용자료 블록처리 등에 사용__
 ```python
 py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
