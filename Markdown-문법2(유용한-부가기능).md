@@ -18,7 +18,7 @@ $$otherwise : 0otherwise : 0$$
 $$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$  
 $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_(x)= \int p_{\theta}(2z)p_{\theta}(y\mid k)dz$$  
 $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
-
+$$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 
 > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
 > - 수식 표현에 제한이 있는 경우, mathjax javaseript를 include하여 사용한다.
