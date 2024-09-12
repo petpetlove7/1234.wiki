@@ -36,6 +36,7 @@ py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
-py_vector = one_hot_encoding("파이",word2index)
-py_vector.dot(torch_vector)
->>> 0.0
+```py_vector = one_hot_encoding("파이",word2index)
+   py_vector.dot(torch_vector)
+   >>> 0.0
+```
