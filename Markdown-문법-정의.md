@@ -82,8 +82,8 @@ __[8단계] `이미지(Image)` : 이미지 보여주기__
 
 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
 
-   <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
-   
+ <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
+
 유형3(이미지 삽입 후, `링크 걸기`)
 
  [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))
@@ -132,6 +132,13 @@ py_vector.dot(torch_vector)
  >* 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
  >* 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
  >  ex) bash, cpp, dockerfile, markdown, yml, html, http, json, r, ruby, xml, sql 등
+
+[4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 필요시 아래 링크를 참조하기 바란다.
+
+>-*[Flow charts](http://flowchart.js.org/)
+>-*[Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
+
+
 
  - __이미지를 쉽게 업로드 하는 방법__<br>
    이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니리 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면?
