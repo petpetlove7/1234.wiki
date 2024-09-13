@@ -1,1 +1,1 @@
-Welcome to the 1234 wiki!
+![image](https://github.com/user-attachments/assets/3cd14241-c7ad-4b1c-8ba7-25bb22ec6593)
