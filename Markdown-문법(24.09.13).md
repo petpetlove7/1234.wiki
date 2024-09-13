@@ -8,14 +8,12 @@
 + [[5단계] 특정 구간을 회색으로 강조하고 싶을 때](#5단계-특정-구간을-회색으로-강조하고-싶을-때)
 + [[6단계] 좌측에 특정 구간을 표시해서 강조하고 싶을 때 (탭 방식으로 중복 형태 가능)](#6단계-좌측에-특정-구간을-표시해서-강조하고-싶을-때-탭-방식으로-중복-형태-가능)
 + [[7단계] URL 링크(Link) : 클릭하면 다른 페이지, 다른 부분으로 이동 가능](#7단계-url-링크link--클릭하면-다른-페이지-다른-부분으로-이동-가능)
-+ [[8단계] 이미지(Image) : 이미지 보여주기](#7단계-이미지image--이미지-보여주기)
++ [[단계] 이미지(Image) : 이미지 보여주기](#7단계-url-링크link--클릭하면-다른-페이지-다른-부분으로-이동-가능)
 <!-- -->
 ---
 ## [1단계] 글자 입력하기 
-```
-아무 글자나 이렇게 타이핑하면 입력이 된다.
-```
-아무 글자나 이렇게 타이핑하면 입력이 된다.
+<!-- -->
+[처음으로](#예제-시작하기)
 <!-- -->
 ---
 ## [2단계] 문단 작성 시에 참고할 내용
@@ -56,7 +54,6 @@ __볼드로 진하게 만들다가 *이탤릭으로 기울이고* 다시 볼드�
   + 홍길동
     * 중대장
       + 프로실망러
-<!-- -->
 [처음으로](#예제-시작하기)
 <!-- -->
 ---
@@ -87,6 +84,7 @@ __볼드로 진하게 만들다가 *이탤릭으로 기울이고* 다시 볼드�
 > 위키백과?
 >> 중대장 드립 검색
 >>> "오늘 중대장은 너희에게 실망했다"<br>
+
 <!-- -->
 [처음으로](#예제-시작하기)
 <!-- -->
@@ -112,46 +110,24 @@ __볼드로 진하게 만들다가 *이탤릭으로 기울이고* 다시 볼드�
 [처음으로](#예제-시작하기)
 <!-- -->
 ---
-## [8단계] 이미지(Image) : 이미지 보여주기
+## [7단계] URL 링크(Link) : 클릭하면 다른 페이지, 다른 부분으로 이동 가능
 ```
-+ 유형1(`이미지` 삽입) : <br>
-![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
-
-+ 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
-<img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
-
-+ 유형3(이미지 삽입 후, `링크 걸기`):<br>
-[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)<br>
-
-+ 유형4(Copy & Paste로 이미지 삽입 후, `링크 생성`):<br>
-<br>
-
-+ 유형5(반응형 이미지 삽입):<br>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/25423296/163456776-7f95b81a-f1ed-45f7-b7ab-8fa810d529fa.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
-  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
-</picture>
+유형1(`설명어`를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io "마우스를 올려놓으면 말풍선이 나옵니다.")  
+유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io>  
+유형3(동일 파일 내 `문단 이동`) : [동일파일 내 문단 이동](#markdown의-반드시-알아야-하는-문법)  
+유형4(동일 파일 내 `문단 이동`) : [[0단계] 글자 입력하기](#0단계-글자-입력하기)
 ```
-+ 유형1(`이미지` 삽입) : <br>
-![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br>
-  
-<!-- -->
-+ 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) : <br>
-<img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"><br>
+유형1(`설명어`를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io "마우스를 올려놓으면 말풍선이 나옵니다.")  
+유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io>  
+유형3(동일 파일 내 `문단 이동`) : [예제 시작하기 처음으로 이동](#예제-시작하기)  
+유형4(동일 파일 내 `문단 이동`) : [[0단계] 글자 입력하기](#0단계-글자-입력하기)<br>
 
-+ 유형3(이미지 삽입 후, `링크 걸기`) : <br>
-[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
-
-<!-- -->
-+ 유형4(Copy & Paste로 이미지 삽입 후, `링크 생성`): <br>
-![test image](https://github.com/user-attachments/assets/29335768-08ed-498d-8ad6-b710412d45da)
-
-+ 유형5(`반응형 이미지` 삽입): <br>
-TBD<br>
+> 유형3 문단 매칭방법 : 제목(header)를 복사 붙여넣기 후,
+> 1) 특수문자 제거
+> 2) 스페이스를 갯수만큼 -로 변경
+> 3) 대문자->소문자로 변경
+> 예) “#Markdown! 장점” -> “#markdown–장점”<br>
 <!-- -->
 [처음으로](#예제-시작하기)
-
 <!-- -->
 ---
