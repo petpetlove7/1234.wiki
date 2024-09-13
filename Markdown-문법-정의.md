@@ -38,7 +38,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
  유형3(이미지 삽입 후, `링크 걸기`)
  [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
 
-Markdown 문법2(유용한 부가기능) 
+__Markdown 문법2(유용한 부가기능)__<br>
 chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만 광장희 고차원 적인 표현을 가능하게 해주는 매우 유용한 문법들이다. 필요할 때마다 참고하여 익히면 큰 도움이 될 것이다.
 
  __[1단계] 표(Table) : 표 그리기__<br>
