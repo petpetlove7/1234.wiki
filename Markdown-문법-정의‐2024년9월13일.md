@@ -195,11 +195,15 @@ py_vector.dot(torch_vector)
 
  - __GitHub의 Issue를 이용하는 방법__<br>
       일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.
+       
 
       Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.
+      (https://private-user-images.githubusercontent.com/180059812/367253881-4414439f-13d2-4172-b6e7-ed0d0f32b88b.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjYyMjMyOTQsIm5iZiI6MTcyNjIyMjk5NCwicGF0aCI6Ii8xODAwNTk4MTIvMzY3MjUzODgxLTQ0MTQ0MzlmLTEzZDItNDE3Mi1iNmU3LWVkMGQwZjMyYjg4Yi5qcGc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTEzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkxM1QxMDIzMTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02Y2ZhNWEyNTQyNTIxYTlkZWQ5NTZkZGViYWUwNGU0ZTI4MzUyNTI3N2I2NmYxMzdlZWY0ZDIwMTgwNGQzNjdlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.9p-BOcw745XnOpgUbQhpc3z9FFUW4-aE_r24jSOy9m4)
+![image](https://github.com/user-attachments/assets/bcd303e7-b718-42ef-a227-fb13029dd138)
 
 
       업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.
+
 
 
       이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 
