@@ -235,7 +235,7 @@ py_vector.dot(torch_vector)
                도저히 개인 실력으로 만들 수 없는 고급 퀄리티 이미지는 아래 무료로 제공하는 사이트를 이용
 
  *`https://pixabay.com/`<br>
- *`https://morguefile.com/`<br> 
+ *`https://morguefile.com/`<br>
  *`http://gratisography.com/`<br>
  *`https://unsplash.com/`<br>
  *`http://littlevisuals.co/`<br>
