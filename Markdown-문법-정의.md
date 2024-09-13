@@ -46,7 +46,7 @@ Markdown 문법2(유용한 부가기능) chapter에서 배울 것들은 위의 �
 $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
 $$otherwise : 0therwise : 0 $$<br>
 $$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
-$$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_(2z)p_{\theta}(y|k)dz$$<br>
+$$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp0(x) = \int p_{\theta}(2z)p_{\theta}$$<br>
 $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 
 [8단계] 이미지(Image) : 이미지 보여주기
