@@ -130,11 +130,9 @@ py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
-```
  >*`뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
  >* 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
  >  ex) bash, cpp, dockerfile, markdown, yml, html, http, json, r, ruby, xml, sql 등
-
 ---
 
  - __이미지를 쉽게 업로드 하는 방법__<br>
