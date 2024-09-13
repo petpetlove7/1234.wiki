@@ -59,10 +59,9 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
  ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
 
 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
-<center>
- <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
-   </center>
 
+ <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
+   
 유형3(이미지 삽입 후, `링크 걸기`)
 
  [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
@@ -160,7 +159,7 @@ __소소한 Tip 그리고 고장났을 때__<br>
 
 마크다운에서 지원하지 않거나 표현하기 어려운 경우 `HTML 태그로 직접 표현`하는 것도 한가지 방법이다.<br>
       
-예를 들어 테마의 특성 때문에 줄바꿈이 잘 되지 않으면,
+```예를 들어 테마의 특성 때문에 줄바꿈이 잘 되지 않으면,
 줄바꿈을 원하는 문장뒤에 <BR/> 태그를 원하는 라인 수만큼 넣으면 된다.
 
 
