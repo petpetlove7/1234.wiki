@@ -47,15 +47,17 @@ $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
 $$otherwise : 0$$<br>
 $$P(w)=U(x/2)(7/5)/Z$$<br>
 $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dz$$<br>
-$$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
+x=argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)<br>
+x=argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)
+
+
 
 [8단계] 이미지(Image) : 이미지 보여주기
  유형1(`이미지` 삽입) :
  ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br>
  유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) : <br>
  <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
- 유형3(이미지 삽입 후, `링크 걸기`)<br>
- [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+ 
 > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
 > - 수식 표현에 제한이 있는 경우, mathjax javaseript를 include하여 사용한다.
 >  ```
