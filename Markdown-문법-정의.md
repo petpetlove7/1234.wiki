@@ -44,13 +44,10 @@ Markdown 문법2(유용한 부가기능) chapter에서 배울 것들은 위의 �
 
 - __[2단계] 수식 : 수학, 논문분석 등에 사용__<br>
 $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
-$$otherwise : 0$$<br>
+$$otherwise : 0therwise : 0 $$<br>
 $$P(w)=U(x/2)(7/5)/Z$$<br>
 $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dz$$<br>
-x=argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)<br>
-x=argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)
-
-
+$$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 
 [8단계] 이미지(Image) : 이미지 보여주기
  유형1(`이미지` 삽입) :
