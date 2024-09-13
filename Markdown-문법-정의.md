@@ -59,12 +59,12 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
  ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
 
 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
-
+<center>
  <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
+   </center>
 
 유형3(이미지 삽입 후, `링크 걸기`)
 
-![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
  [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
 
 __Markdown 문법2(유용한 부가기능)__<br>
@@ -105,4 +105,8 @@ py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
+
+ - 이미지를 쉽게 업로드 하는 방법
+  << 이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니리 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면?
+     필자가 추천하고 싶은 방식은 크게 3가지이다.
 
