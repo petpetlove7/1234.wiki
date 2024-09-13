@@ -196,8 +196,7 @@ py_vector.dot(torch_vector)
  - __GitHub의 Issue를 이용하는 방법__<br>
       일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.
        
-       ![image](https://github.com/user-attachments/assets/0ed4430c-e7f0-4552-a1c6-62ce141a83cb)
-
+       ![image](https://github.com/user-attachments/assets/615fae6d-516f-4d57-877c-7220f51e4c05)
 
       Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.
 
