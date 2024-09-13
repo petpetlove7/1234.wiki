@@ -2,9 +2,8 @@ Markdown 문법
 글을 작성할 때 마다 꼭 사용하는 문법들만 간추려 글을 쓰는 순서 및 흐름대로 기술하였다. 초보자라면 이 부분만 숙지해도 오늘을 보람찬 날로 만들 수 있을 것이다. 너무0 쉬워 더 어려운 문법을 배우고 싶으시다면 다음 Chapter인 [Markdown의 기타 문법 넘어가시기 바란다.실습은 간단하다. 마크다운 에디터를 실행한 후, 아래의 [1단계] ~ [8단계]까지 회색박스의 코드를 직접 손으로 코딩하신 후, 미리보기 화면으로 어떻게 보이는지 확인하시면 된다.
 
 [1단계] 헤더(Header) : 제목, 문단별 제목을 쓰고 싶을 때 글의 구조(개요) 및 큰 틀을 잡을 때 사용한다.
-
 # 제목 1단계
-## 제목 2단계  
+## 제목 2단계
 ### 제목 3단계
 #### 제목 4단계
 ##### 제목 5단계
@@ -61,7 +60,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
  유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) : <br>
  <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
  유형3(이미지 삽입 후, `링크 걸기`)<br>
-[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+ ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
 __Markdown 문법2(유용한 부가기능)__<br>
 chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만 광장희 고차원 적인 표현을 가능하게 해주는 매우 유용한 문법들이다. 필요할 때마다 참고하여 익히면 큰 도움이 될 것이다.
 
