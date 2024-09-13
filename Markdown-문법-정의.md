@@ -31,7 +31,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 Markdown 문법2(유용한 부가기능) chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만 광장희 고차원 적인 표현을 가능하게 해주는 매우 유용한 문법들이다.<br> 
 필요할 때마다 참고하여 익히면 큰 도움이 될 것이다.
 
-- __[1단계] 표(Table) : 표 그리기__<br>
+ __[1단계] 표(Table) : 표 그리기__<br>
 
 |                 |__수학__                        | __평가__               |
 |:--- | ---: | :---: |
@@ -42,7 +42,7 @@ Markdown 문법2(유용한 부가기능) chapter에서 배울 것들은 위의 �
 > - 해더(머리글)를 분리하고 싶은 경우, 위 예저와 같이 2번째 라인에  ---을 사용하면 된다.
 > - 정렬이 필요한 경우, 콜론(:) 기호를 구분선(---) 왼쪽, 오른쪽, 양쪽에 배치 한다 .
 
-- __[2단계] 수식 : 수학, 논문분석 등에 사용__<br>
+ __[2단계] 수식 : 수학, 논문분석 등에 사용__<br>
 $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
 $$otherwise : 0therwise : 0 $$<br>
 $$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
@@ -54,7 +54,8 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
  ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br>
  유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) : <br>
  <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
- 
+ 유형3(이미지 삽입 후, `링크 걸기`)
+ [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
 > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
 > - 수식 표현에 제한이 있는 경우, mathjax javaseript를 include하여 사용한다.
 >  ```
@@ -66,8 +67,9 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 > - 몇 가지를 예를 들자면, 수식은 $$으로 둘러쌓여야 하고 (),{}으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
 - __[3단계] 코드 블록(Code Block) : 소스코드, 외부 인용자료 블록처리 등에 사용__
+
 ```python
-py_vector("파이",word2index)
+py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
