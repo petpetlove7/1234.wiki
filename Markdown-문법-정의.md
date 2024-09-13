@@ -66,12 +66,13 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 > - 몇 가지를 예를 들자면, 수식은 $$으로 둘러쌓여야 하고 (),{}으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
 - __[3단계] 코드 블록(Code Block) : 소스코드, 외부 인용자료 블록처리 등에 사용__
+
+```py_vector = one_hot_encoding("파이",word2index)
+   py_vector.dot(torch_vector)
+   >>> 0.0
+```
 ```python
 py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
-```
-```py_vector = one_hot_encoding("파이",word2index)
-   py_vector.dot(torch_vector)
-   >>> 0.0
 ```
