@@ -234,11 +234,11 @@ py_vector.dot(torch_vector)
             `무료 이미지` __제공 Site__<br>
                도저히 개인 실력으로 만들 수 없는 고급 퀄리티 이미지는 아래 무료로 제공하는 사이트를 이용
 
-*https://pixabay.com/
-*https://morguefile.com/
-*http://gratisography.com/
-*https://unsplash.com/
-*http://littlevisuals.co/
+*https://pixabay.com/<br>
+*https://morguefile.com/<br>
+*http://gratisography.com/<br>
+*https://unsplash.com/<br>
+*http://littlevisuals.co/<br>
 
 __소소한 Tip 그리고 고장났을 때__<br>
 
