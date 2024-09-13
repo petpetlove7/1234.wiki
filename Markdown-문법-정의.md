@@ -135,8 +135,8 @@ py_vector.dot(torch_vector)
 
 [4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 필요시 아래 링크를 참조하기 바란다.
 
->-*[Flow charts](http://flowchart.js.org/)
->-*[Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
+>* [Flow charts](http://flowchart.js.org/)
+>* [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
 
 
 
