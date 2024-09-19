@@ -145,7 +145,6 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 
  [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))
 
-
 <!-- -->
 [처음으로](#예제-시작하기)
 <!-- -->
