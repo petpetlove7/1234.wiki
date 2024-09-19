@@ -19,7 +19,7 @@
 [12단계-UML-다이어그램](#12단계-UML-다이어그램-순서도-흐름도-등을-표현할-때-유용하다)<br>
 <hr/>
 
-## 1.Markdown 문법
+- Markdown 문법
 
 글을 작성할 때 마다 꼭 사용하는 문법들만 간추려 글을 쓰는 순서 및 흐름대로 기술하였다. 초보자라면 이 부분만 숙지해도 오늘을 보람찬 날로 만들 수 있을 것이다. 너무 쉬워 더 어려운 문법을 배우고 싶으시다면 다음 Chapter인 Markdown의 기타 문법으로 넘어가시기 바란다.
 
@@ -113,17 +113,17 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 
 - __[8단계] `이미지(Image)` : 이미지 보여주기__
 
- 유형1(`이미지` 삽입) :
+  +  유형1(`이미지` 삽입) :
+ 
+   ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
 
- ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
+   + 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
 
- 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
+    <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
 
- <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
+   + 유형3(이미지 삽입 후, `링크 걸기`)
 
- 유형3(이미지 삽입 후, `링크 걸기`)
-
- [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))
+    [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))
 
 <hr/>
 
@@ -159,8 +159,6 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
     > - 표현형식은 `latex` 표기법과 동일하다.
     >- 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
-<hr/>
-
 - __[3단계] `코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__
 
 
@@ -173,8 +171,6 @@ py_vector.dot(torch_vector)
    > * 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
    > * 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
      ex) bash, cpp, dockerfile, markdown, yml, html, http, json, r, ruby, xml, sql 등
-
-<hr/>
 
 - __[4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 필요시 아래 링크를 참조하기 바란다.__
 
@@ -189,18 +185,16 @@ py_vector.dot(torch_vector)
       최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.
       성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.
 
-<hr/>
-
   __이미지를 쉽게 업로드 하는 방법__<br>
      이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니리 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면?
      필자가 추천하고 싶은 방식은 크게 3가지이다.
 - __GitHub의 Issue를 이용하는 방법__<br>
   + 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
-     ![image](https://github.com/user-attachments/assets/5af03ac5-35ec-4ce8-a5b7-9ae1d4f36fd5)
+    <p align="center"><img src="https://github.com/user-attachments/assets/5af03ac5-35ec-4ce8-a5b7-9ae1d4f36fd5" width="700" height="400"></p>
   +  Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.<br>
-     ![image](https://github.com/user-attachments/assets/9078aaba-56e6-4e91-9761-0ac69479ccdc)
+     <p align="center"><img src="https://github.com/user-attachments/assets/9078aaba-56e6-4e91-9761-0ac69479ccdc" width="600" height="300"></p>
   +  업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.<br>
-     ![image](https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2)
+     <p align="center"><img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300"></p>
   +   이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 
       편리하다고 하겠다.
 
