@@ -149,15 +149,15 @@ $$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
 $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y|k)dz$$<br>
 $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 
-      > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
-      > - 수식 표현에 제한이 있는 경우, `mathjax` javaseript를 include하여 사용한다.
-      >```
-      >   script type="text/javascript"
-      >   src=`"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML`">
-      >   </script>
-      >   ```
-      > - 표현형식은 `latex` 표기법과 동일하다.
-      >- 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
+    > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
+    > - 수식 표현에 제한이 있는 경우, `mathjax` javaseript를 include하여 사용한다.
+    >```
+    >   script type="text/javascript"
+    >   src=`"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML`">
+    >   </script>
+    >   ```
+    > - 표현형식은 `latex` 표기법과 동일하다.
+    >- 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
 <hr/>
 
