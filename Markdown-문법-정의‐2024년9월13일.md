@@ -226,12 +226,12 @@ __[4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유�
   __이미지를 쉽게 업로드 하는 방법__<br>
      이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니리 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면?
      필자가 추천하고 싶은 방식은 크게 3가지이다.
-- GitHub의 Issue를 이용하는 방법__<br>
+- __GitHub의 Issue를 이용하는 방법__<br>
   + 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
      ![image](https://github.com/user-attachments/assets/5af03ac5-35ec-4ce8-a5b7-9ae1d4f36fd5)
       Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.<br>
      ![image](https://github.com/user-attachments/assets/9078aaba-56e6-4e91-9761-0ac69479ccdc)
-      업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.<br>
+  +  업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.<br>
      ![image](https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2)
       이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 
       편리하다고 하겠다.
