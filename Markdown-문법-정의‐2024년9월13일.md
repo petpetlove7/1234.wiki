@@ -163,11 +163,13 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 
 - __[3단계] `코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__
 
+~~~
 ```python
 py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
+~~~
 
    > * 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
    > * 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
