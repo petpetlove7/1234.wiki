@@ -114,7 +114,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 
 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
 
-<img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200">
+<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"></p>
 
 유형3(이미지 삽입 후, `링크 걸기`)
 
