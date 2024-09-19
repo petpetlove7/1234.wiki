@@ -200,7 +200,7 @@ py_vector.dot(torch_vector)
   +  Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.<br>
      <p align="center"><img src="https://github.com/user-attachments/assets/9078aaba-56e6-4e91-9761-0ac69479ccdc" width="600" height="300"></p>
   +  업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.<br>
-     ![image](https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2)
+     <p align="center"><img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300"></p>
   +   이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 
       편리하다고 하겠다.
 
