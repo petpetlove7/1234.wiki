@@ -177,6 +177,14 @@ py_vector.dot(torch_vector)
 >* [Flow charts](http://flowchart.js.org/)
 >* [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
    __실전연습__
 
    자! 이제 Markdown의 거의 모든 문법을 알아보았다. 백견이 불여일타이므로 반드시 직접 마크다운 문서를 작성해보자.<br>
