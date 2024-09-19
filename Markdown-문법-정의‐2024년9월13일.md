@@ -3,9 +3,8 @@
  1.https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/
 <!-- -->
 ---
- # 목 차
+ # __목 차__
 
-[1단계 헤더(Header](#1단계)
  
 
 [처음으로]
@@ -160,7 +159,7 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 [처음으로]
 <!-- -->
 ---
-# __[3단계] `코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__
+ __[3단계] `코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__
 
 ```python
 py_vector = one_hot_encoding("파이",word2index)
@@ -176,7 +175,7 @@ py_vector.dot(torch_vector)
 <!-- -->
 ---
 
-#__[4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 필요시 아래 링크를 참조하기 바란다.__
+__[4단계] UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 필요시 아래 링크를 참조하기 바란다.__
 
 >* [Flow charts](http://flowchart.js.org/)
 >* [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
