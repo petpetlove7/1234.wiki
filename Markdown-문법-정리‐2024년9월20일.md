@@ -218,7 +218,6 @@ chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만
      $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dz$$  
      $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$   
     ```
-
 $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
 
 $$otherwise : 0therwise : 0 $$<br>
@@ -229,6 +228,7 @@ $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_{\theta}(x) = \int p
 
 $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 
+
     > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
     > - 수식 표현에 제한이 있는 경우, `mathjax` javaseript를 include하여 사용한다.
     >
@@ -237,9 +237,8 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
     >   src=`"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML`">
     >   </script>
     >   ```
-    >
     > - 표현형식은 `latex` 표기법과 동일하다.
-    >- 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
+    > - 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
 - __[3단계] `코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__
 
