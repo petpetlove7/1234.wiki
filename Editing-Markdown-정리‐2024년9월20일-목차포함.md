@@ -304,13 +304,12 @@ __UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 
 >* [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
 
 ```mermaid
-graph TD;
+   graph TD;
     A-->B;
     A-->C;
     B-->D;
     C-->D;
-```<br>
-
+```
 <!-- -->
 [처음으로](#)
 <!-- -->
