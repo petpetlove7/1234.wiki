@@ -218,11 +218,13 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 
     > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
     > - 수식 표현에 제한이 있는 경우, `mathjax` javaseript를 include하여 사용한다.
+    >
     >```
     >   script type="text/javascript"
     >   src=`"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML`">
     >   </script>
     >   ```
+    >
     > - 표현형식은 `latex` 표기법과 동일하다.
     >- 몇 가지를 예를 들자면, 수식은 `$$`으로 둘러쌓여야 하고 `(),{}`으로 감싸면 우선순위를 고려한 동일 단위로 인식한다.
 
@@ -267,7 +269,7 @@ graph TD;
   + 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
     <p align="center"><img src="https://github.com/user-attachments/assets/64dd0912-6266-47dd-a0f5-dc3a45cf71f0" width="700" height="400"></p>
   +  Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동으로 업로드가 된다.<br>
-     <p align="center"><img src="https://github.com/user-attachments/assets/9078aaba-56e6-4e91-9761-0ac69479ccdc" width="600" height="300"></p>
+     <p align="center"><img src="https://github.com/user-attachments/assets/3d2da983-f1d1-4150-b79f-38d0dcb52e1f" width="600" height="300"></p>
   +  업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스트로 복사한 URL로 접속해보았다.<br>
      <p align="center"><img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300"></p>
   +   이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 
