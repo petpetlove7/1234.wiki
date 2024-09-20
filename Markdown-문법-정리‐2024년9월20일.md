@@ -319,7 +319,7 @@ __이미지 만들기 막막할 때__<br>
 * __```무료 이미지``` 제공 Site__<br>
 
      도저히 개인 실력으로 만들 수 없는 고급 퀄리티 이미지는 아래 무료로 제공하는 사이트를 이용하자.<br>
-  +``` https://pixabay.com/```<br>
+  + https://pixabay.com/<br>
   + https://morguefile.com/<br>
   + http://gratisography.com/<br>
   + https://unsplash.com/<br>
