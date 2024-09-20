@@ -194,25 +194,21 @@ __링크(Link) : 클릭하면 다른 페이지, 다른 부분으로 이동 가�
 # 8단계-이미지
 
 __`이미지(Image)` : 이미지 보여주기__<br>
-
-     유형1(`이미지` 삽입) :  
-     ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
+```
+유형1(`이미지` 삽입) :  
+![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
   
-     유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
-     <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
-     HTML 태그<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
-     유형3(이미지 삽입 후, `링크 걸기`)
-     [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
+<img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
 
+유형3(이미지 삽입 후, `링크 걸기`)
+[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+```
   + 유형1(`이미지` 삽입) :  
-   ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
-
+   ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br>
    + 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
-
-    <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
-
+    <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p><br>
    + 유형3(이미지 삽입 후, `링크 걸기`)
-
     [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))<br>
 
 <!-- -->
@@ -284,6 +280,11 @@ __`수식` : 수학, 논문분석 등에 사용__<br>
 # 11단계-코드-블록
 __`코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__<br>
 
+```python
+py_vector = one_hot_encoding("파이",word2index)
+py_vector.dot(torch_vector)
+>>> 0.0
+```
 ```python
 py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
