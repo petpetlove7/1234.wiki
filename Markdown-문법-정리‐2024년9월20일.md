@@ -209,12 +209,20 @@ chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만
    > - 해더(머리글)를 분리하고 싶은 경우, 위 예저와 같이 2번째 라인에 `---`을 사용하면 된다.
    > - 정렬이 필요한 경우, 콜론(`:`) 기호를 구분선(`---`) 왼쪽, 오른쪽, 양쪽에 배치 한다 .
 
-- __[2단계]`수식` : 수학, 논문분석 등에 사용__<br>
-$$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
-$$otherwise : 0therwise : 0 $$<br>
-$$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
-$$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y|k)dz$$<br>
-$$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
+- __[2단계]`수식` : 수학, 논문분석 등에 사용__
+
+    ```
+      $$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
+
+      $$otherwise : 0therwise : 0 $$<br>
+
+      $$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
+
+      $$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y|k)dz$$<br>
+
+      $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
+    ```
+
 
     > - 필자가 사용하는 지킬 테마는 별도 설정없이 위 예제와 같이 자유롭게 사용할 수 있다.
     > - 수식 표현에 제한이 있는 경우, `mathjax` javaseript를 include하여 사용한다.
