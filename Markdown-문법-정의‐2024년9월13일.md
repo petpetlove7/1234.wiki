@@ -44,7 +44,7 @@
 ##### 제목 5단계
 ###### 제목 6단계
 
-<hr/>
+---
 
 - __[2단계] `수평선` : 내용을 명시적으로 구분하고 싶을 때 하는 용어이다.__<br/>
 
@@ -101,7 +101,7 @@
 
 
 <hr/>
--__[5단계] `강조` : 문장 내 강조하고 싶은 단어를 눈에 띄게 하고 싶을 때 하는 용어이다.__
+-__ [5단계] `강조` : 문장 내 강조하고 싶은 단어를 눈에 띄게 하고 싶을 때 하는 용어이다. __<br>
 
     ```
      __볼드(진하게)__
@@ -168,6 +168,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
   
     유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
     <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
+    HTML 태그<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
 
     유형3(이미지 삽입 후, `링크 걸기`)
     [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
