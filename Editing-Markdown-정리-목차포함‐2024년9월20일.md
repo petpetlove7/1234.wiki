@@ -285,11 +285,11 @@ py_vector = one_hot_encoding("파이",word2index)
 py_vector.dot(torch_vector)
 >>> 0.0
 ```
-```python
-py_vector = one_hot_encoding("파이",word2index)
-py_vector.dot(torch_vector)
->>> 0.0
-```
+  ```python
+     py_vector = one_hot_encoding("파이",word2index)
+     py_vector.dot(torch_vector)
+     >>> 0.0
+   ```
 
    > * 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
    > * 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
@@ -329,7 +329,11 @@ __나머지 자료들외 작성__<br>
       연습문제2 : 이 포스팅과 동일한 문서 만들기<br>
       최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.
       성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.
-
+   >연습문제2 정답
+   >1.필자의 블로그 Github에 접속
+   >2.우측의 Clone or download(녹색버튼) 클릭
+   >3./theorydb.github.io-master/_posts/ 폴더 이동
+   >4.2019-05-22-envops-blog-how-to-use-md.markdown를 확인
   __이미지를 쉽게 업로드 하는 방법__<br>
      이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니리 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면?
      필자가 추천하고 싶은 방식은 크게 3가지이다.
