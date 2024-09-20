@@ -167,12 +167,12 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
      유형1(`이미지` 삽입) :  
      ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
   
-    유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
-    <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
-    HTML 태그<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
+     유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
+     <img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
+     HTML 태그<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p>
 
-    유형3(이미지 삽입 후, `링크 걸기`)
-    [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+     유형3(이미지 삽입 후, `링크 걸기`)
+     [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
     ```
   + 유형1(`이미지` 삽입) :  
    ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
@@ -193,10 +193,17 @@ chapter에서 배울 것들은 위의 기능보다는 사용 빈도가 낮지만
 
 - __[1단계] `표(Table)` : 표 그리기__<br>
 
-|                 |__수학__                        | __평가__               |
+    ```
+     |                  | 수학                        | 평가              |  
+     |:--- | ---: | :---: |  
+     | 철수             | 90            | 참잘했어요. |  
+     | 영희           | 50            | 분발하세요. |
+    ```
+
+|                       |__수학__                           | __평가__                  |
 |:--- | ---: | :---: |
-| 철수           | 90                      | 참잘했어요. |
-| 영희         | 50                      | 분발하세요. |
+| 철수                | 90                | 참잘했어요. |
+| 영희               | 50                | 분발하세요. |
 
    > - 라인 단위로 생각하면서 구분자(`|`)로 열을 구분해주면 위와 같이 대충 그려도 알아서 예쁘게 완성된다.
    > - 해더(머리글)를 분리하고 싶은 경우, 위 예저와 같이 2번째 라인에 `---`을 사용하면 된다.
