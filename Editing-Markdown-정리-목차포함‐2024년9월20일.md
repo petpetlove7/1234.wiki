@@ -228,9 +228,9 @@ __`표(Table)` : 표 그리기__<br>
 | 철수                | 90                | 참잘했어요. |
 | 영희               | 50                | 분발하세요. |
 
-   > - 라인 단위로 생각하면서 구분자(`|`)로 열을 구분해주면 위와 같이 대충 그려도 알아서 예쁘게 완성된다.
-   > - 해더(머리글)를 분리하고 싶은 경우, 위 예저와 같이 2번째 라인에 `---`을 사용하면 된다.
-   > - 정렬이 필요한 경우, 콜론(`:`) 기호를 구분선(`---`) 왼쪽, 오른쪽, 양쪽에 배치 한다 .<br>
+> - 라인 단위로 생각하면서 구분자(`|`)로 열을 구분해주면 위와 같이 대충 그려도 알아서 예쁘게 완성된다.
+> - 해더(머리글)를 분리하고 싶은 경우, 위 예저와 같이 2번째 라인에 `---`을 사용하면 된다.
+> - 정렬이 필요한 경우, 콜론(`:`) 기호를 구분선(`---`) 왼쪽, 오른쪽, 양쪽에 배치 한다 .<br>
 
 <!-- -->
 [처음으로](#)
@@ -272,20 +272,20 @@ x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)<br>
 
 # 11단계-코드-블록
 __`코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__<br>
-
+````
 ```python
-  py_vector = one_hot_encoding("파이",word2index)
-  py_vector.dot(torch_vector)
-  >>> 0.0
+py_vector = one_hot_encoding("파이",word2index)
+py_vector.dot(torch_vector)
+>>> 0.0
 ```
-  ```python
-     py_vector = one_hot_encoding("파이",word2index)
-     py_vector.dot(torch_vector)
-     >>> 0.0
-   ```
-
-   > * 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
-   > * 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
+````
+```python
+py_vector = one_hot_encoding("파이",word2index)
+py_vector.dot(torch_vector)
+>>> 0.0
+```
+> * 뒤에 python이라고 쓰면 python 언어 스타일에 맞게 구문이 강조된다.<br>
+> * 보통 강조하고 싶은 프로그래밍 언어를 그대로 쓰면 된다.<br>
      ex) bash, cpp, dockerfile, markdown, yml, html, http, json, r, ruby, xml, sql 등<br>
 
 <!-- -->
@@ -298,20 +298,20 @@ __UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 
 >* [Flow charts](http://flowchart.js.org/)
 >* [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
 
->```mermaid
->   graph TD;
->    A-->B;
->    A-->C;
->    B-->D;
->   C-->D;
->```
-```mermaid
-   graph TD;
-   A-->B;
-   A-->C;
-   B-->D;
-   C-->D;
 ```
+mermaid
+graph TD;
+A-->B;
+ A-->C;
+B-->D;
+C-->D;
+```
+mermaid<br>
+graph TD;<br>
+A-->B;<br>
+A-->C;<br>
+B-->D;<br>
+C-->D;<br>
 
 <!-- -->
 [처음으로](#)
