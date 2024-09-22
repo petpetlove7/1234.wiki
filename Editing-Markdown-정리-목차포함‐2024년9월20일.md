@@ -218,7 +218,7 @@ __`이미지(Image)` : 이미지 보여주기__<br>
    ![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br>
    + 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :
     <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p><br>
-   + 유형3(이미지 삽입 후, `링크 걸기`)
+   + 유형3(이미지 삽입 후, `링크 걸기`)<br>
     [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/))<br>
 
 <!-- -->
