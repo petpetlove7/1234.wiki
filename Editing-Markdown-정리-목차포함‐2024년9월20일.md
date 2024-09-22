@@ -297,9 +297,9 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$
 __`코드 블록(Code Block)` : 소스코드, 외부 인용자료 블록처리 등에 사용__<br>
 
 ```python
-py_vector = one_hot_encoding("파이",word2index)
-py_vector.dot(torch_vector)
->>> 0.0
+  py_vector = one_hot_encoding("파이",word2index)
+  py_vector.dot(torch_vector)
+  >>> 0.0
 ```
   ```python
      py_vector = one_hot_encoding("파이",word2index)
@@ -327,15 +327,16 @@ __UML 다이어그램 : 순서도, 흐름도 등을 표현할 때 유용하다. 
 >    A-->B;
 >    A-->C;
 >    B-->D;
->    C-->D;
-```
+>   C-->D;
+>```
 ```mermaid
    graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+   A-->B;
+   A-->C;
+   B-->D;
+   C-->D;
 ```
+
 <!-- -->
 [처음으로](#)
 <!-- -->
