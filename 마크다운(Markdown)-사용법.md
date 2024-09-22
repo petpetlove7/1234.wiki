@@ -86,6 +86,7 @@
 글을 작성할 때 마다 꼭 사용하는 문법들만 간추려 글을 쓰는 순서<br> 및 흐름대로 기술하였다. 초보자라면 이 부분만 숙지해도 오늘을<br> 보람찬 날로 만들 수 있을 것이다. 너무 쉬워 더 어려운 문법을 배<br>우고 싶으시다면 다음 Chapter인 `Markdown의 기타 문법`으로 넘<br>어가시기 바란다.<br>
 
 실습은 간단하다. 마크다운 에디터를 실행한 후, 아래의 [1단계] ~ <br>[8단계]까지 회색박스의 코드를 직접 손으로 코딩하신 후, 미리보<br>기 화면으로 어떻게 보이는지 확인하시면 된다.<br>
+---
 
 #__[1단계] `헤더(Header)` : 제목, 문단별 제목을 쓰고 싶을 때__<br>
 글의 구조(개요) 및 큰 틀을 잡을 때 사용한다.
@@ -106,7 +107,8 @@
 <!-- -->
 [처음으로](#)
 <!-- -->
----<br>
+---
+
 + __[2단계] `수평선` : 내용을 명시적으로 구분하고 싶을 때__<br>
 ```
 ---
@@ -217,13 +219,12 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 [![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
 ```
 유형1(`이미지` 삽입) :  
-![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")
-  
+![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png "인공지능")<br> 
 유형2(`사이즈를 조절`하고 싶은 경우 HTML 태그로 처리) :   
-<img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="300" height="200"> 
-
+<p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p><br>
 유형3(이미지 삽입 후, `링크 걸기`)
-[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)<br>
+
 <!-- -->
 [처음으로](#)
 <!-- -->
