@@ -1,5 +1,6 @@
 
-<참고자료> : https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/
+## 참고자료 
++ https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/
 
 # 목차
 - [1단계-헤더](#1단계-헤더)
@@ -49,7 +50,7 @@ __`헤더(Header)` : 제목, 문단별 제목을 쓰고 싶을 때__<br>
 __`수평선` : 내용을 명시적으로 구분하고 싶을 때 하는 용어이다.__<br>
 
 
-         \---
+         ---
          제목 1단계
           ---
           제목 2단계
