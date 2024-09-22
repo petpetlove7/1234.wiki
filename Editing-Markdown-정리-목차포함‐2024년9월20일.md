@@ -276,7 +276,7 @@ $$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
 >```
 >   script type="text/javascript"
 >
->   src=`"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML`">
+>   src=```"https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML```">
 >
 >   </script>
 > ```
