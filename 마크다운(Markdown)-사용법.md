@@ -154,3 +154,6 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io>  
 유형3(동일 파일 내 `문단 이동`) : [동일파일 내 문단 이동](#markdown의-반드시-알아야-하는-문법)  
 ```
+유형1(설명어를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io/)<br>
+유형2(URL 보여주고 자동연결) : https://theorydb.github.io/<br>
+유형3(동일 파일 내 문단 이동) : [동일파일 내 문단 이동](https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/#markdown%EC%9D%98-%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%98%EB%8A%94-%EB%AC%B8%EB%B2%95)<br>
