@@ -1,7 +1,7 @@
 # 개요
 > 지금 당장 필요한 마크다운(Markdown) 문법부터 단계적으로 배워봅시다.
-목차
-Markdown이란?
++ 목차
+   - Markdown이란?
 Markdown 에디터 뭘 쓸까?
 Markdown 문법1(반드시 알아야 하는)
 Markdown 문법2(유용한 부가기능)
