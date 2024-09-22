@@ -308,3 +308,24 @@ py_vector.dot(torch_vector)
  필요시 아래 링크를 참조하기 바란다.
 >- [Flow charts](http://flowchart.js.org/)
 >- [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
+<!-- -->
+[처음으로](#)
+<!-- -->
+---
+
+__실전연습__<br>
+자! 이제 Markdown의 거의 모든 문법을 알아보았다. 백견이 불여일타이므로 반드시 직접<br> 마크다운 문서를 작성해보자.
+연습문제1 : 위의 문법 실습을 그대로 타이핑하는 문서 만들기
+연습문제2 : 이 포스팅과 동일한 문서 만들기
+최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.
+성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.
+연습문제2 정답
+
+[필자의 블로그 Github](https://github.com/theorydb/theorydb.github.io)에 접속
+우측의 Clone or download(녹색버튼) 클릭
+/theorydb.github.io-master/_posts/ 폴더 이동
+2019-05-22-envops-blog-how-to-use-md.markdown를 확인
+이미지를 쉽게 업로드 하는 방법
+이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니라 이미지도 마치 데이터베이스 처럼 평생 관리하고 싶다면? 필자가 추천하고 싶은 방식은 크게 3가지이다.
+
+GitHub의 Issue를 이용하는 방법
