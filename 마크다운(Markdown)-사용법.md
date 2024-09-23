@@ -86,9 +86,10 @@
       * 위 링크에서 다운로드 가능하다. 단, 무료버전은 한계가 많다.(특히 편집탭이 4개밖에<br> 열리지 않는다.)<br>
       * 클라우드 공유 방식이 아닌 PC에 설치하는 프로그램이다. 기능이 아주 뛰어나진 않다.<br>
       * 가끔 `서버가 다운되거나 인터넷이 느린 경우` PC에서 작업하기 때문에 사용할 수 있다<br>는 점이 장점이다.<br>
-+ 그 외의 에디터<br>
-   - MacDown(for MAC)<br>
-   - https://jbt.github.io/markdown-editor<br>
+
++ 그 외의 에디터
+   - [MacDown(for MAC)](https://macdown.uranusjr.com/)
+   - https://jbt.github.io/markdown-editor
 
 필자의 경우 위 세가지 모두 사용한다. 인터넷이 느린 반응을 보일 경우 Markdown Pad로 초안<br>을 작성하고, StackEdit에서 보정 및 예쁜 시각화 지원을 이용한 후 Git을 통해 배포한다. 이후<br>경미한 수정을 할 경우 배포까지 하는 것은 배보다 배꼽이 큰 형국이므로, Prose를 이용하여 즉<br>시 수정한다.<br>
 일단 `초보자`라면 또는 포스트를 보고 실습을 원하신다면 위의 Markdown Pad 공식 사이트 링<br>크를 클릭하여 PC에 설치 후 아래 소개될 문법을 익히며 예제를 따라 타이핑해보자. 설치가 아<br>주 쉽다. 그냥 다운로드 버튼으로 다운받아 Next 버튼만 누르면 금방 깔린다.<br> 
