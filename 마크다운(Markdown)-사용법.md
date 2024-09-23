@@ -358,11 +358,11 @@ __이미지를 쉽게 업로드 하는 방법__<br>
 이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니라 이미지도 마치 데이<br>터베이스 처럼 평생 관리하고 싶다면? 필자가 추천하고 싶은 방식은 크게 3가지이다.<br>
 + __GitHub의 Issue를 이용하는 방법__<br>
   - 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
-<img src="https://github.com/user-attachments/assets/1ec65579-dd98-40c0-b1f4-0b6bfa6f3a94" width="700" height="400">
+<img src="https://github.com/user-attachments/assets/1ec65579-dd98-40c0-b1f4-0b6bfa6f3a94" width="700" height="400"><br>
 + Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동<br>으로 업로드가 된다.<br>
- <img src="https://github.com/user-attachments/assets/3d2da983-f1d1-4150-b79f-38d0dcb52e1f" width="600" height="300">
+ <img src="https://github.com/user-attachments/assets/3d2da983-f1d1-4150-b79f-38d0dcb52e1f" width="600" height="300"><br>
 + 업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스<br>트로 복사한 URL로 접속해보았다.<br>
-<img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300">
+<img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300"><br>
 
 + 이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하<br>기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 편리하다고 하겠다.<br>
 
