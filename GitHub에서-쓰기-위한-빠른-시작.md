@@ -14,15 +14,15 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 
 프로필 추가 정보(README)가 이미 있는 경우 프로필 페이지에서 편집할 수 있습니다.<br>
 
-1. GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
-2. 프로필 추가 정보 옆에 있는 ![image](https://github.com/user-attachments/assets/ce906d14-0b4d-4329-bb14-0523b739142f) 을(를) 클릭합니다.<br>
+➊ GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
+➋ 프로필 추가 정보 옆에 있는 ![image](https://github.com/user-attachments/assets/ce906d14-0b4d-4329-bb14-0523b739142f) 을(를) 클릭합니다.<br>
 ![image](https://github.com/user-attachments/assets/0cd71338-665b-454b-8293-f4663ee91a1d)
 
 # __방문자에게 적합한 이미지 추가__<br>
 GitHub의 통신에 이미지를 포함할 수 있습니다. 여기서는 배너와 같이 응답성이 뛰어난 이미지를 프로<br>필 추가 정보의 맨 위에 추가합니다.<br>
 HTML <`picture`> 요소를 `prefers-color-scheme` 미디어 기능과 함께 사용하면 방문자가 라이트 모드<br> 또는 다크 모드를 사용하는지 여부에 따라 변경되는 이미지를 추가할 수 있습니다. 자세한 내용은 "[테<br>마 설정 관리](https://docs.github.com/ko/get-started/accessibility/managing-your-theme-settings)"을(를) 참조하세요.<br>
 
-➊ 다음 표시를 복사하여 `README.md` 파일에 붙여넣습니다.<br>
+❶ 다음 표시를 복사하여 `README.md` 파일에 붙여넣습니다.<br>
 ```
 HTML
 <picture>
