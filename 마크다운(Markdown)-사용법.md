@@ -215,8 +215,8 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io>  
 유형3(동일 파일 내 `문단 이동`) : [동일파일 내 문단 이동](#markdown의-반드시-알아야-하는-문법)  
 ```
-유형1(설명어를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io/)<br>
-유형2(URL 보여주고 자동연결) : https://theorydb.github.io/<br>
+유형1(`설명어`를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io/ "마우스를 올려놓으면 말풍선이 나옵니다.")<br>
+유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io/><br>
 유형3(동일 파일 내 문단 이동) : [동일파일 내 문단 이동](#markdown-에디터-뭘-쓸까)<br>
 
 >유형3 문단 매칭방법 : 제목(header)를 복사 붙여넣기 후,
