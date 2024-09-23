@@ -10,3 +10,5 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 
 # __프로필 추가 정보 생성 또는 편집__<br>
 1. GitHub 사용자 이름과 이름이 같은 리포지토리를 만들어 `README.md` 파일을 사용하여 리포지토리<br>를 초기화합니다. 자세한 내용은 "[프로필 추가 정보 관리](https://docs.github.com/ko/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme)"을(를) 참조하세요.<br>
+
+1. 다음 표시를 복사하여 `README.md` 파일에 붙여넣습니다.<br>
