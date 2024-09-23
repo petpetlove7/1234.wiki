@@ -358,11 +358,11 @@ __이미지를 쉽게 업로드 하는 방법__<br>
 이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니라 이미지도 마치 데이<br>터베이스 처럼 평생 관리하고 싶다면? 필자가 추천하고 싶은 방식은 크게 3가지이다.<br>
 + __GitHub의 Issue를 이용하는 방법__<br>
   - 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
-    <p align="center"><img src="https://github.com/user-attachments/assets/1ec65579-dd98-40c0-b1f4-0b6bfa6f3a94" width="700" height="400"></p>
+<img src="https://github.com/user-attachments/assets/1ec65579-dd98-40c0-b1f4-0b6bfa6f3a94" width="700" height="400">
 + Write 탭에 PC에 있는 이미지를 `Drag & Drop`한다. 최종 저장을 안해도 GitHub에 자동<br>으로 업로드가 된다.<br>
-     <p align="center"><img src="https://github.com/user-attachments/assets/3d2da983-f1d1-4150-b79f-38d0dcb52e1f" width="600" height="300"></p>
+ <img src="https://github.com/user-attachments/assets/3d2da983-f1d1-4150-b79f-38d0dcb52e1f" width="600" height="300">
 + 업로드가 다 되면 위 그림과 같은 경로가 생기므로 `해당 URL을 복사해서 사용`한다. 테스<br>트로 복사한 URL로 접속해보았다.<br>
-     <p align="center"><img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300"></p>
+<img src="https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2" width="600" height="300">
 
 + 이 방식은 즉석 URL을 생성하는데는 최고의 방법이나, 대신 이미지를 체계적으로 관리하<br>기가 어렵다. 대신 중요하지 않은 그림은 이 방식으로 운영하면 편리하다고 하겠다.<br>
 
@@ -376,7 +376,7 @@ __이미지를 쉽게 업로드 하는 방법__<br>
    - 필자가 자주 애용하는 방식이다.
    - 예를 들면 `theorydb.github.io\assets\img\`의 위치에 `포스트 계층과 동일하게 폴더를 만들어 포스트 제목-일련번호`의 형태로 파일을 저장한 후<br>,  https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png와 같<br>은 방식으로 링크를 걸어 활용한다.<br>
    - 물론, 이미지 파일 관리에 있어 노가다가 첨가되고 GitHub에 이미지를 먼저 올리지 않으<br>면 Markdown을 작성하며 실시간으로 확인할 수 없다는 불편한 점이 있다.<br>
-   - 하지만 필자가 처음 블로그를 개발했을 때 가장 중요했던 목적 하나는 블로그 서비스가<br> 종료되더라도 포스트와 이미지를 개인 DB화 하여 영구 보존하는 것이었기에 큰  불만이 <br>없는 방식이다. 더불어 숙달되어 큰 불편을 느끼지 않는다.<br>
+   - 하지만 필자가 처음 블로그를 개발했을 때 가장 중요했던 목적 하나는 블로그 서비스가<br> 종료되더라도 포스트와 이미지를 개인 DB화 하여 영구 보존하는 것이었기에 큰 불만이 <br>없는 방식이다. 더불어 숙달되어 큰 불편을 느끼지 않는다.<br>
 
 + 기타
   - 구글드라이브, 플리커, 드랍박스에 이미지를 체계적으로 관리하고 URL을 생성하여 연결<br>하는 것도 한가지 방법이다.<br>
