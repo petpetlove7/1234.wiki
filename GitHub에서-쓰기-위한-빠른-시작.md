@@ -6,4 +6,7 @@ Markdown은 일반 텍스트 서식을 지정하기 위한 읽고 쓰기 쉬운 
 
 Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)" 또는 GitHub Skills[Markdown를 활용하<br>여 의사소통하기](https://github.com/skills/communicate-using-markdown) 코스로 시작하는 것이 좋습니다.<br>
 
-프로필 추가 정보(README)가 이미 있는 경우 기존 추가 정보에 일부 기능을 추가하거나 다음과 같은<br> about-me.md와(과) 같은 Markdown 파일을 사용하여 gist를 만들어 이 가이드를 준수할 수 있습니다.<br> 자세한 내용은 "[gists 만들기](https://docs.github.com/ko/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)"을(를) 참조하세요.<br>
+프로필 추가 정보(README)가 이미 있는 경우 기존 추가 정보에 일부 기능을 추가하거나 다음과 같은<br> `about-me.md`와(과) 같은 Markdown 파일을 사용하여 gist를 만들어 이 가이드를 준수할 수 있습니다.<br> 자세한 내용은 "[gists 만들기](https://docs.github.com/ko/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)"을(를) 참조하세요.<br>
+
+# __프로필 추가 정보 생성 또는 편집__<br>
+1. GitHub 사용자 이름과 이름이 같은 리포지토리를 만들어 `README.md` 파일을 사용하여 리포지토리<br>를 초기화합니다. 자세한 내용은 "[프로필 추가 정보 관리](https://docs.github.com/ko/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme)"을(를) 참조하세요.<br>
