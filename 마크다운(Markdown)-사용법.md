@@ -348,11 +348,11 @@ py_vector.dot(torch_vector)
 2. 연습문제2 : 이 포스팅과 동일한 문서 만들기
 최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.<br>성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.
 
-> `연습문제2` 정답
-> 1. 필자의 블로그 Github에 접속
-> 2. 우측의 `Clone or download`(녹색버튼) 클릭
-> 3. `/theorydb.github.io-master/_posts/` 폴더 이동
-> 4. `2019-05-22-envops-blog-how-to-use-md.markdown`를 확인
+> `연습문제2` 정답<br>
+> 1. `[필자의 블로그 Github]`(https://github.com/theorydb/theorydb.github.io)에 접속<br>
+> 2. 우측의 `Clone or download`(녹색버튼) 클릭<br>
+> 3. `/theorydb.github.io-master/_posts/` 폴더 이동<br>
+> 4. `2019-05-22-envops-blog-how-to-use-md.markdown`를 확인<br>
 
 __이미지를 쉽게 업로드 하는 방법__<br>
 이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니라 이미지도 마치 데이<br>터베이스 처럼 평생 관리하고 싶다면? 필자가 추천하고 싶은 방식은 크게 3가지이다.<br>
