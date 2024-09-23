@@ -9,12 +9,12 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 프로필 추가 정보(README)가 이미 있는 경우 기존 추가 정보에 일부 기능을 추가하거나 다음과 같은<br> `about-me.md`와(과) 같은 Markdown 파일을 사용하여 gist를 만들어 이 가이드를 준수할 수 있습니다.<br> 자세한 내용은 "[gists 만들기](https://docs.github.com/ko/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)"을(를) 참조하세요.<br>
 
 # __프로필 추가 정보 생성 또는 편집__<br>
-➊ GitHub 사용자 이름과 이름이 같은 리포지토리를 만들어 `README.md` 파일을 사용하여 리포지토리<br>를 초기화합니다. 자세한 내용은 "[프로필 추가 정보 관리](https://docs.github.com/ko/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme)"을(를) 참조하세요.<br>
+❶ GitHub 사용자 이름과 이름이 같은 리포지토리를 만들어 `README.md` 파일을 사용하여 리포지토리<br>를 초기화합니다. 자세한 내용은 "[프로필 추가 정보 관리](https://docs.github.com/ko/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme)"을(를) 참조하세요.<br>
 ➋ `README.md` 파일을 편집하고 파일을 만들 때 자동으로 추가되며 `### Hi there`로 시작하는 템플릿<br> 텍스트를 삭제합니다.<br>
 
 프로필 추가 정보(README)가 이미 있는 경우 프로필 페이지에서 편집할 수 있습니다.<br>
 
-➊ GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
+❶ GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
 ➋ 프로필 추가 정보 옆에 있는 ![image](https://github.com/user-attachments/assets/ce906d14-0b4d-4329-bb14-0523b739142f) 을(를) 클릭합니다.<br>
 ![image](https://github.com/user-attachments/assets/0cd71338-665b-454b-8293-f4663ee91a1d)
 
@@ -53,7 +53,7 @@ Markdown에서 이미지를 사용하는 방법에 대한 자세한 내용은 "[
 # __표 추가하기__<br>
 Markdown 테이블을 사용하여 정보를 구성할 수 있습니다. 이번에는 테이블을 사용하여 가장 많이 사<br>용되는 프로그래밍 언어 또는 프레임워크, 학습하는 데 시간을 투자하는 것 또는 좋아하는 취미 등에<br> 대해 순위를 지정하여 자신을 소개하는 방법을 학습할 겁니다. 테이블 열에 숫자가 포함된 경우 머리글<br> 행 아래 구문 `--:`을 사용하여 열을 오른쪽 정렬하기에 유용합니다.<br>
 
-➊  __파일 편집__ 탭으로 돌아갑니다.<br>
+❶  __파일 편집__ 탭으로 돌아갑니다.<br>
 ➋ 자신을 소개하려면 `</picture>` 태그 아래에 두 줄에 다음과 같이 `## About me` 머리글과 짧은 단<br>락을 추가합니다.<br>
 
 ➌ 이 단락 아래에 두 줄에 다음 태그를 복사하고 붙여넣어 표를 삽입합니다.<br>
