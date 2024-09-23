@@ -248,7 +248,7 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 <p align="center"><img src="https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png" width="400" height="200"></p> 
 
 유형3(이미지 삽입 후, `링크 걸기`)
-[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)
+[![이미지](https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png)](https://theorydb.github.io/think/2019/06/25/think-future-ai/)<br>
 이상 글을 쓸 때 매번 사용하는 Markdown의 문법을 알아보았다.
 <!-- -->
 [처음으로](#)
