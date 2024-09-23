@@ -356,7 +356,7 @@ py_vector.dot(torch_vector)
 > 3. `/theorydb.github.io-master/_posts/` 폴더 이동<br>
 > 4. `2019-05-22-envops-blog-how-to-use-md.markdown`를 확인<br>
 
-__이미지를 쉽게 업로드 하는 방법__<br>
+# __이미지를 쉽게 업로드 하는 방법__<br>
 이미지를 웹 어디에 저장하는 것이 편리할까? 더불어 포스트 뿐만 아니라 이미지도 마치 데이<br>터베이스 처럼 평생 관리하고 싶다면? 필자가 추천하고 싶은 방식은 크게 3가지이다.<br>
 + __GitHub의 Issue를 이용하는 방법__<br>
   - 일종의 편법인데 GitHub에서 `Issue를 하나 생성`한다.<br>
