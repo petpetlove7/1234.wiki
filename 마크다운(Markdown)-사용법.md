@@ -1,6 +1,8 @@
  ## 참고자료
 + https://theorydb.github.io/envops/2019/05/22/envops-blog-how-to-use-md/<br>
 + [MarkDown Wiki 사용 예제](https://github.com/ohipark/btstack/wiki/MarkDown-Wiki-%EC%82%AC%EC%9A%A9-%EC%98%88%EC%A0%9C)
++ [GitHub에서 쓰기 위한 빠른 시작](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
++ [기본 쓰기 및 서식 지정 구문](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 <!-- -->
 ---
 # 목차
