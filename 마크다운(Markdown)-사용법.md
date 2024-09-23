@@ -351,7 +351,7 @@ py_vector.dot(torch_vector)
 최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.<br>성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.
 
 > `연습문제2` 정답<br>
-> 1. `[필자의 블로그 Github]`(https://github.com/theorydb/theorydb.github.io)에 접속<br>
+> 1. [`필자의 블로그 Github`](https://github.com/theorydb/theorydb.github.io)에 접속<br>
 > 2. 우측의 `Clone or download`(녹색버튼) 클릭<br>
 > 3. `/theorydb.github.io-master/_posts/` 폴더 이동<br>
 > 4. `2019-05-22-envops-blog-how-to-use-md.markdown`를 확인<br>
