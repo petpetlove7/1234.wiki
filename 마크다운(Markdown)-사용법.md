@@ -376,7 +376,7 @@ py_vector.dot(torch_vector)
 
 + __GitHub를 이용하는 방법__
    - 필자가 자주 애용하는 방식이다.
-   - 예를 들면 `theorydb.github.io\assets\img\`의 위치에 포스트 계층과 동일하게 폴더를<br> 만들어 `포스트 제목-일련번호`의 형태로 파일을 저장한 후<br>,  https://theorydb.github.io/assets/img/think/2019-06-25-think-future-ai-1.png 와 같<br>은 방식으로 링크를 걸어 활용한다.<br>
+   - 예를 들면 `theorydb.github.io\assets\img\`의 위치에 포스트 계층과 동일하게 폴더를<br> 만들어 `포스트 제목-일련번호`의 형태로 파일을 저장한 후<br>,  https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2 와 같<br>은 방식으로 링크를 걸어 활용한다.<br>
    - 물론, 이미지 파일 관리에 있어 노가다가 첨가되고 GitHub에 이미지를 먼저 올리지 않으<br>면 Markdown을 작성하며 실시간으로 확인할 수 없다는 불편한 점이 있다.<br>
    - 하지만 필자가 처음 블로그를 개발했을 때 가장 중요했던 목적 하나는 블로그 서비스가<br> 종료되더라도 포스트와 이미지를 개인 DB화 하여 영구 보존하는 것이었기에 큰 불만이 <br>없는 방식이다. 더불어 숙달되어 큰 불편을 느끼지 않는다.<br>
 
