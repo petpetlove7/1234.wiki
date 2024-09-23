@@ -30,7 +30,6 @@ HTML
  <source media="(prefers-color-scheme: light)" srcset="YOUR-LIGHTMODE-IMAGE">
  <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
 </picture>
-
 ```
 2. 태그의 개체 틀을 선택한 이미지의 URL로 바꿉 있습니다. 또는 기능을 먼저 시도하려면 아래 예제<br>에서 URL을 복사할 수 있습니다.<br>
    - 다크 모드를 사용하는 방문자에게 표시할 이미지의 URL로 `YOUR-DARKMODE-IMAGE`을(를) 대체<br>합니다.<br>
@@ -38,5 +37,6 @@ HTML
    - 예를 들어 방문자가 `prefers-color-scheme` 기능을 지원하지 않는 브라우저를 사용하는 경우<br>와 같이 어떤 이미지도 색상에 매칭할 수 없는 경우 `YOUR-DEFAULT-IMAGE`을(를) 표시할 이미지<br>의 URL로 대체합니다.<br>
 3. 화면 읽기 프로그램을 사용하는 방문자가 이미지에 액세스할 수 있도록 하려면 이미지에 대한 설<br>명으로 `YOUR-ALT-TEXT`을(를) 대체합니다.<br>
 4. 이미지가 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br>
+Markdown에서 이미지를 사용하는 방법에 대한 자세한 내용은 "[기본 쓰기 및 서식 지정 구문](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images)<br>
 
-Markdown에서 이미지를 사용하는 방법에 대한 자세한 내용은 "[기본 쓰기 및 서식 지정 구문](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images).
+# __반응형 이미지의 예__<br>
