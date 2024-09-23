@@ -55,3 +55,13 @@ Markdown 테이블을 사용하여 정보를 구성할 수 있습니다. 이번�
 
 1. __파일 편집__ 탭으로 돌아갑니다.<br>
 2. 자신을 소개하려면 `</picture>` 태그 아래에 두 줄에 다음과 같이 `## About me` 머리글과 짧은 단<br>락을 추가합니다.<br>
+
+3. 이 단락 아래에 두 줄에 다음 태그를 복사하고 붙여넣어 표를 삽입합니다.<br>
+```
+## About me
+
+Hi, I'm Mona. You might recognize me as GitHub's mascot.
+```
+## About me
+
+Hi, I'm Mona. You might recognize me as GitHub's mascot.
