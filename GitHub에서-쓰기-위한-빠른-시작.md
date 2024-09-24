@@ -99,7 +99,7 @@ Markdown 테이블을 사용하여 정보를 구성할 수 있습니다. 이번�
 ```
 ## About me
 
-Hi, I'm Mona. You might recognize me as GitHub's mascot.<br>
+Hi, I'm Mona. You might recognize me as GitHub's mascot.
 ```
 
 3. 이 단락 아래에 두 줄에 다음 태그를 복사하고 붙여넣어 표를 삽입합니다.<br>
