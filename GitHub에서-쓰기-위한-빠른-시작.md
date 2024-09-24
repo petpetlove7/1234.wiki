@@ -172,14 +172,36 @@ YOUR TABLE
 
 </details>
 ```
-![image](https://github.com/user-attachments/assets/148e0b26-6e98-45b5-9641-1e78f38c7f47)
+![image](https://github.com/user-attachments/assets/c79b5e30-a4c4-4f17-86b2-5fcb2e069217)<br>
 <!-- -->
 [처음으로](#)
 <!-- -->
 ---
 
 ## 따옴표 추가
-__따옴표 추가__<br>
+ __따옴표 추가__<br>
+
+Markdown에는 콘텐츠의 서식을 지정하는 많은 옵션이 있습니다. 여기서는 페이지를 나누는 가로 규칙<br>과 즐겨 찾는 따옴표의 서식을 지정하는 블록 따옴표를 추가할 것입니다.<br>
+1. 파일 아래쪽의 `</details>` 태그 아래에 있는 두 줄은 세 개 이상의 대시를 입력하여 가로 규칙을<br> 추가합니다.<br>
+```
+---
+```
+2. `---` 줄 아래에 다음과 같이 태그를 입력하여 따옴표를 추가합니다.
+```
+> QUOTE
+```
+`QUOTE`을 원하는 따옴표로 대체합니다. 또는 아래 예제에서 따옴표를 복사합니다.<br>
+3. 모든 항목이 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br>
+
+ __따옴표의 예__<br>
+```
+---
+> If we pull together and commit ourselves, then we can push through anything.
+
+— Mona the Octocat
+```
+ __따옴표 모양__<br>
+![image](https://github.com/user-attachments/assets/c2acd41e-c074-4247-8709-12ccdba2914d)<br>
 
 <!-- -->
 [처음으로](#)
