@@ -250,7 +250,7 @@ __작업 내용 저장__
 
    - 고급 서식 기능에 대해 계속 알아봅니다. 예를 들어 "[다이어그램 만들기](https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)" 및 "[코드 블록 만들기 및 <br>강조 표시](https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks)"을 참조하세요.<br>
 
-   - GitHub, 이슈, 끌어오기 요청 및 토론에서 통신할 때 새 기술을 사용합니다. 자세한 내용은 "[GitHub에서 통신](https://docs.github.com/ko/get-started/using-github<br>/communicating-on-github)"을(를) 참조하세요.<br>
+   - GitHub, 이슈, 끌어오기 요청 및 토론에서 통신할 때 새 기술을 사용합니다. 자세한 내용은 "[GitHub<br>에서 통신](https://docs.github.com/ko/get-started/using-github/communicating-on-github)"을(를) 참조하세요.<br>
 
 <!-- -->
 [처음으로](#)
