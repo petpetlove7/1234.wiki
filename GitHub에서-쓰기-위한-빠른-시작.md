@@ -1,3 +1,8 @@
+## 참고자료
++ [GitHub에서 쓰기 위한 빠른 시작](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+<!-- -->
+---
+
 # 목차
 + [GitHub에서 쓰기 위한 빠른 시작](#GitHub에서-쓰기-위한-빠른-시작)
 + [소개](#소개)
