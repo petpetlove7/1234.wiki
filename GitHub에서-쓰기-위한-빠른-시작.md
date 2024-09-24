@@ -36,7 +36,7 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 
 프로필 추가 정보(README)가 이미 있는 경우 프로필 페이지에서 편집할 수 있습니다.<br>
 
-1.GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
+1. GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
 2. 프로필 추가 정보 옆에 있는 ![image](https://github.com/user-attachments/assets/ce906d14-0b4d-4329-bb14-0523b739142f) 을(를) 클릭합니다.<br>
 ![image](https://github.com/user-attachments/assets/0cd71338-665b-454b-8293-f4663ee91a1d)
 <!-- -->
@@ -49,7 +49,7 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 GitHub의 통신에 이미지를 포함할 수 있습니다. 여기서는 배너와 같이 응답성이 뛰어난 이미지를 프로<br>필 추가 정보의 맨 위에 추가합니다.<br>
 HTML <`picture`> 요소를 `prefers-color-scheme` 미디어 기능과 함께 사용하면 방문자가 라이트 모드<br> 또는 다크 모드를 사용하는지 여부에 따라 변경되는 이미지를 추가할 수 있습니다. 자세한 내용은 "[테<br>마 설정 관리](https://docs.github.com/ko/get-started/accessibility/managing-your-theme-settings)"을(를) 참조하세요.<br>
 
-❶ 다음 표시를 복사하여 `README.md` 파일에 붙여넣습니다.<br>
+1. 다음 표시를 복사하여 `README.md` 파일에 붙여넣습니다.<br>
 ```
 HTML
 <picture>
@@ -58,12 +58,12 @@ HTML
  <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
 </picture>
 ```
-➋ 태그의 개체 틀을 선택한 이미지의 URL로 바꿉 있습니다. 또는 기능을 먼저 시도하려면 아래 예제<br>에서 URL을 복사할 수 있습니다.<br>
+2. 태그의 개체 틀을 선택한 이미지의 URL로 바꿉 있습니다. 또는 기능을 먼저 시도하려면 아래 예제<br>에서 URL을 복사할 수 있습니다.<br>
    - 다크 모드를 사용하는 방문자에게 표시할 이미지의 URL로 `YOUR-DARKMODE-IMAGE`을(를) 대체<br>합니다.<br>
    - 라이트 모드를 사용하는 방문자에게 표시할 이미지의 URL로 `YOUR-LIGHTMODE-IMAGE`을(를) 대<br>체합니다.<br>
    - 예를 들어 방문자가 `prefers-color-scheme` 기능을 지원하지 않는 브라우저를 사용하는 경우<br>와 같이 어떤 이미지도 색상에 매칭할 수 없는 경우 `YOUR-DEFAULT-IMAGE`을(를) 표시할 이미지<br>의 URL로 대체합니다.<br>
-➌ 화면 읽기 프로그램을 사용하는 방문자가 이미지에 액세스할 수 있도록 하려면 이미지에 대한 설<br>명으로 `YOUR-ALT-TEXT`을(를) 대체합니다.<br>
-➍ 이미지가 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br>
+3. 화면 읽기 프로그램을 사용하는 방문자가 이미지에 액세스할 수 있도록 하려면 이미지에 대한 설<br>명으로 `YOUR-ALT-TEXT`을(를) 대체합니다.<br>
+4. 이미지가 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br>
 Markdown에서 이미지를 사용하는 방법에 대한 자세한 내용은 "[기본 쓰기 및 서식 지정 구문](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images)<br>
 <!-- -->
 [처음으로](#)
@@ -92,11 +92,10 @@ Markdown에서 이미지를 사용하는 방법에 대한 자세한 내용은 "[
  __표 추가하기__<br>
 Markdown 테이블을 사용하여 정보를 구성할 수 있습니다. 이번에는 테이블을 사용하여 가장 많이 사<br>용되는 프로그래밍 언어 또는 프레임워크, 학습하는 데 시간을 투자하는 것 또는 좋아하는 취미 등에<br> 대해 순위를 지정하여 자신을 소개하는 방법을 학습할 겁니다. 테이블 열에 숫자가 포함된 경우 머리글<br> 행 아래 구문 `--:`을 사용하여 열을 오른쪽 정렬하기에 유용합니다.<br>
 
-❶  __파일 편집__ 탭으로 돌아갑니다.<br>
+1.  __파일 편집__ 탭으로 돌아갑니다.<br>
 
-➋ 자신을 소개하려면 `</picture>` 태그 아래에 두 줄에 다음과 같이 `## About me` 머리글과 짧은 단<br>락을 추가합니다.<br>
+2. 자신을 소개하려면 `</picture>` 태그 아래에 두 줄에 다음과 같이 `## About me` 머리글과 짧은 단<br>락을 추가합니다.<br>
 
-➌ 이 단락 아래에 두 줄에 다음 태그를 복사하고 붙여넣어 표를 삽입합니다.<br>
 ```
 ## About me
 
