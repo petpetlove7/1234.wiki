@@ -114,7 +114,6 @@ Markdown
 
 5. 테이블이 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br> 자세한 내용은 "[테이블로 구성 정보](https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)"을(를) 참조하세요.<br>
 
-
 __테이블 예제__<br>
 
 ```
@@ -149,6 +148,27 @@ YOUR TABLE
 
 </details>
 ```
+2. `<summary>` 태그 사이에 테이블에 순위를 지정한 항목으로 `THINGS-TO-RANK`를 대체합니다.<br>
+3. 필요에 따라 섹션을 기본적으로 열려 있는 것으로 표시하려면 `<details>` 태그에 `open` 특성을 추가합니다.<br>
+```
+<details open>
+```
+4. 축소된 섹션이 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br>
+
+ __축소된 섹션의 예__<br>
+```
+<details>
+<summary>My top languages</summary>
+
+| Rank | Languages |
+|-----:|-----------|
+|     1| JavaScript|
+|     2| Python    |
+|     3| SQL       |
+
+</details>
+```
+![image](https://github.com/user-attachments/assets/148e0b26-6e98-45b5-9641-1e78f38c7f47)
 <!-- -->
 [처음으로](#)
 <!-- -->
