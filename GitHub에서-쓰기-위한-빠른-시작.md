@@ -60,8 +60,28 @@ Markdown 테이블을 사용하여 정보를 구성할 수 있습니다. 이번�
 ```
 ## About me
 
-Hi, I'm Mona. You might recognize me as GitHub's mascot.
+Hi, I'm Mona. You might recognize me as GitHub's mascot.<br>
 ```
-## About me
+## About me<br>
+Hi, I'm Mona. You might recognize me as GitHub's mascot.<br>
 
-Hi, I'm Mona. You might recognize me as GitHub's mascot.
+3. 이 단락 아래에 두 줄에 다음 태그를 복사하고 붙여넣어 표를 삽입합니다.<br>
+```
+Markdown
+| Rank | THING-TO-RANK |
+|-----:|---------------|
+|     1|               |
+|     2|               |
+|     3|               |
+```
+Markdown
+| Rank | THING-TO-RANK |
+|-----:|---------------|
+|     1|               |
+|     2|               |
+|     3|               |
+
+
+4. 오른쪽 열에 THING-TO-RANK을(를) "언어", "취미" 또는 기타 항목으로 바꾸고 열을 항목 목록으로<br> 채웁니다.<br>
+
+5. 테이블이 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br> 자세한 내용은 "[테이블로 구성 정보](https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)"을(를) 참조하세요.<br>
