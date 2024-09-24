@@ -86,7 +86,7 @@ Markdown
 
 5. 테이블이 올바르게 렌더링되었는지 확인하려면 __미리 보기__ 탭을 클릭합니다.<br> 자세한 내용은 "[테이블로 구성 정보](https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)"을(를) 참조하세요.<br>
 
-__ 테이블 예제__<br>
+__테이블 예제__<br>
 
 ```
 ## About me
@@ -99,6 +99,9 @@ Hi, I'm Mona. You might recognize me as GitHub's mascot.
 |     2| Python    |
 |     3| SQL       |
 ```
+__테이블 형태__<br>
+![image](https://github.com/user-attachments/assets/c1615d38-533c-4b41-8e9c-261624d02615)<br>
+
 
 
 
