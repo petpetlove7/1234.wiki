@@ -338,6 +338,22 @@ py_vector.dot(torch_vector)
  필요시 아래 링크를 참조하기 바란다.
 >- [Flow charts](http://flowchart.js.org/)
 >- [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
+````
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+````
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 <!-- -->
 [처음으로](#)
 <!-- -->
