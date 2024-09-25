@@ -1,0 +1,71 @@
+
+| 스타일| 구문| 바로 가기 키| 예시| 출력|
+| :------------ | :------------ | :------------ |:------------|:------------|
+| Bold| `** ** 또는 __ __ `| `Command`+`B`(Mac)<br> 또는 `Ctrl`+`B`<br>(Windows/Linux)|`**This is bold`<br> `text**` |**굵게 표시된 텍스트**|
+| 이탤릭체|`* * 또는 _ _ `| `Command`+`I`(Mac)<br> 또는 `Ctrl`+`I`<br>(Windows/Linux) |`_This text is`<br> `italicized_`| _기울임꼴로 표시된 <br>텍스트_|
+| 취소선|` ~~ ~~ `| None|`~~This was`<br>`mistaken text~~`|~~실수하여 취소된 텍<br>스트~~|
+| 굵게 및 중첩된 기울<br>임꼴| `** ** 및 _ _ `| None|`**This text is`<br>`_extremely_`<br>`important**`|**매우 _중요한_ 텍스트**|
+| 모든 굵게 및 기울임<br>꼴| `*** *** `| None  |`***All this text`<br> `is important***`|***모든 텍스트가 중요***|
+| 아래 첨자| `<sub> </sub>`| None |`This is a`<br>`<sub>superscript</`<br>`sub> text`|<sub>아래 첨자 </sub> 텍스트입니<br>다.|
+| 위 첨자| `<sup> </sup> `| None |`This is a`<br>`<sup>superscript</`<br>`sup> text`|<sup>위 첨자 </sup> 텍스트입니다.|
+
+[[[#888,#ff0 다크테스트]]]
+
+이름  | 나이 | 직업
+----- | ---- | ----
+홍길동 | 30   | 개발자
+김철수 | 25   | 디자이너
+
+
+
+주석[^1]: [위키벡과 마크다운 문서](http://ko.wikipedia.org/wiki/마크다운)
+[출처] [마크다운 문법](https://blog.naver.com/enshs/220992891446)|작성자 [sgoing](https://blog.naver.com/enshs)
+
+| 이름   | 나이   | 직업   |
+|:------------|:------------|:------------ |
+| 홍길동 | 30   | 개발자 |
+
+
+
+| 김철수 | 25   | 디자이너 |
+
+
+
+
+|**제목**|레이팅|감상평|
+|:---:|---:|---|
+|복수는 나의 것|⭐⭐⭐⭐⭐|내가|
+|올드 보이|⭐⭐⭐⭐⭐|좋아하는|
+|친절한 금자씨|⭐⭐⭐⭐⭐|박찬욱 영화!|
+
+
+*기울여 쓰기*
+_기울여 쓰기_
+__굵게 쓰기__
+~~취소선~~
+<u>밑줄</u>
+
+---
+
+장보기
+
+- [x] 계란
+- [ ] 당근
+- [ ] 우유
+
+---
+
+- [ ] 아메리카노
+- [x] 카페라떼
+- [ ] 카푸치노
+
+
+<span style="color: tomato">빨강</span>
+
+
+
+$$f(x)= if x < x_{min} : (x/x_{min})^a$$<br>
+$$otherwise : 0therwise : 0 $$<br>
+$$P(w)=U(x/2)(7/5)/ZP(w) = U(x/2)(7/5)/Z$$<br>
+$$p_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y\mid k)dzp_{\theta}(x) = \int p_{\theta}(2z)p_{\theta}(y|k)dz$$<br>
+$$x = argmax_k((x_t-x_u+x_v)^T*x_m)/(||x_b-x_k+x_l||)$$<br>
