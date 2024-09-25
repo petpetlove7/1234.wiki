@@ -32,6 +32,11 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 ---
 ## 프로필 추가 정보 생성 또는 편집
  __프로필 추가 정보 생성 또는 편집__<br>
+
+프로필 추가 정보를 사용하면 커뮤니티에 자신에 대한 정보를 공유할 수 있습니다. 추가 정보는 프로필<br> 페이지의 최상단에 표시됩니다.
+
+프로필 추가 정보(README)가 아직 없는 경우 추가할 수 있습니다.
+
 1. GitHub 사용자 이름과 이름이 같은 리포지토리를 만들어 `README.md` 파일을 사용하여 리포지토리<br>를 초기화합니다. 자세한 내용은 "[프로필 추가 정보 관리](https://docs.github.com/ko/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme#adding-a-profile-readme)"을(를) 참조하세요.<br>
 2. `README.md` 파일을 편집하고 파일을 만들 때 자동으로 추가되며 `### Hi there`로 시작하는 템플릿<br> 텍스트를 삭제합니다.<br>
 
