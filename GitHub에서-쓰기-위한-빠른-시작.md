@@ -65,7 +65,7 @@ HTML
  <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
 </picture>
 ```
-2. 태그의 개체 틀을 선택한 이미지의 URL로 바꿉 있습니다. 또는 기능을 먼저 시도하려면 아래 예제<br>에서 URL을 복사할 수 있습니다.<br>
+2. 태그의 개체 틀을 선택한 이미지의 URL로 바꿀 수 있습니다. 또는 기능을 먼저 시도하려면 아래 예제<br>에서 URL을 복사할 수 있습니다.<br>
    - 다크 모드를 사용하는 방문자에게 표시할 이미지의 URL로 `YOUR-DARKMODE-IMAGE`을(를) 대체<br>합니다.<br>
    - 라이트 모드를 사용하는 방문자에게 표시할 이미지의 URL로 `YOUR-LIGHTMODE-IMAGE`을(를) 대<br>체합니다.<br>
    - 예를 들어 방문자가 `prefers-color-scheme` 기능을 지원하지 않는 브라우저를 사용하는 경우<br>와 같이 어떤 이미지도 색상에 매칭할 수 없는 경우 `YOUR-DEFAULT-IMAGE`을(를) 표시할 이미지<br>의 URL로 대체합니다.<br>
