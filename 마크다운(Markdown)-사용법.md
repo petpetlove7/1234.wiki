@@ -30,20 +30,20 @@
 > 지금 당장 필요한 마크다운(Markdown) 문법부터 단계적으로 배워봅시다.
 
 + 목차
-   - Markdown이란?
-   - Markdown 에디터 뭘 쓸까?
-   - Markdown 문법1(반드시 알아야 하는)
-   - Markdown 문법2(유용한 부가기능)
-   - 실전연습
-   - 이미지를 쉽게 업로드 하는 방법
-   - 소소한 Tip 그리고 고장났을 때
+   - <mark> Markdown이란?</mark>
+   - <mark> Markdown 에디터 뭘 쓸까?</mark>
+   - <mark> Markdown 문법1(반드시 알아야 하는)</mark>
+   - <mark> Markdown 문법2(유용한 부가기능)</mark>
+   - <mark> 실전연습</mark>
+   - <mark> 이미지를 쉽게 업로드 하는 방법</mark>
+   - <mark> 소소한 Tip 그리고 고장났을 때</mark>
 <!-- -->
 [처음으로](#)
 <!-- -->
 ---
 # Markdown이란?
-`Markdown`은 문서 작성을 지원하는 태그(Tag) 형식의 문법이다.<br>
-> __What is Markdown? (출처 - 위키백과)__<br>
+ <mark>Markdown</mark>은 문서 작성을 지원하는 태그(Tag) 형식의 문법이다.<br>
+> __ >What is Markdown? (출처 - 위키백과)__<br>
 > 마크다운(markdown)은 일반 텍스트 문서의 양식을 편집하는 문법이다. README 파일이 <br>나 온라인 문서, 혹은 일반 텍스트 편집기로 문서 양식을 편집할 때 쓰인다. 마크다운을 이<br>용해 작성된 문서는 쉽게 HTML 등 다른 문서 형태로 변환이 가능하다.<br>
 
 + __익숙한 MSWord나 한글(HWP)로 작성하면 안 되나요?__<br>
@@ -75,22 +75,22 @@
    - Q. 얼마면 돼? 얼마나 편리한데? 등 <br> 그 외 온라인(인터넷)이 차단(비행기, 네트워크 장애, 비용 문제 등)될 때도 대비할 필요가<br> 있다.
 
 + 추천 에디터
-   - Prose.io<br>
+   - <mark>Prose.io<br></mark>
       * 어디서나 접속 가능하다.<br>
       * Git에 접속하여 `배포없이 바로 Markdown의 수정이 가능`하다.<br>
       * 위 링크를 클릭하여 필자가 작성한 Prose.io 설치 및 사용법을 알아보자.<br>
-   - StackEdit<br>
+   - <mark>StackEdit<br></mark>
       * 위에 열거한 `구글드라이브, Git, 텀블러 전부 저장 및 배포` 가능하다.<br>
       * 어느 PC에서 접속해도 `동시성이 보장`된다.<br>
       * 예쁜 Icon부터 논문 수식까지 거의 모든 마크다운 표현이 가능하다.<br>
-   - MarkdownPad<br>
+   - <mark>MarkdownPad<br></mark>
       * 위 링크에서 다운로드 가능하다. 단, 무료버전은 한계가 많다.(특히 편집탭이 4개밖에<br> 열리지 않는다.)<br>
       * 클라우드 공유 방식이 아닌 PC에 설치하는 프로그램이다. 기능이 아주 뛰어나진 않다.<br>
       * 가끔 `서버가 다운되거나 인터넷이 느린 경우` PC에서 작업하기 때문에 사용할 수 있다<br>는 점이 장점이다.<br>
 
 + 그 외의 에디터
-   - [MacDown(for MAC)](https://macdown.uranusjr.com/)
-   - https://jbt.github.io/markdown-editor
+   - <mark>[MacDown(for MAC)](https://macdown.uranusjr.com/)</mark>
+   - <mark>https://jbt.github.io/markdown-editor</mark>
 
 필자의 경우 위 세가지 모두 사용한다. 인터넷이 느린 반응을 보일 경우 Markdown Pad로 초안<br>을 작성하고, StackEdit에서 보정 및 예쁜 시각화 지원을 이용한 후 Git을 통해 배포한다. 이후<br>경미한 수정을 할 경우 배포까지 하는 것은 배보다 배꼽이 큰 형국이므로, Prose를 이용하여 즉<br>시 수정한다.<br>
 일단 `초보자`라면 또는 포스트를 보고 실습을 원하신다면 위의 Markdown Pad 공식 사이트 링<br>크를 클릭하여 PC에 설치 후 아래 소개될 문법을 익히며 예제를 따라 타이핑해보자. 설치가 아<br>주 쉽다. 그냥 다운로드 버튼으로 다운받아 Next 버튼만 누르면 금방 깔린다.<br> 
@@ -102,7 +102,7 @@
 ## Markdown 문법1
 + _Markdown 문법1(반드시 알아야 하는)_<br>
 
-글을 작성할 때 마다 꼭 사용하는 문법들만 간추려 글을 쓰는 순서 및 흐름대로 기술하였다. 초<br>보자라면 이 부분만 숙지해도 오늘을 보람찬 날로 만들 수 있을 것이다. 너무 쉬워 더 어려운<br> 문법을 배우고 싶으시다면 다음 Chapter인 `Markdown의 기타 문법`으로 넘어가시기 바란다.<br>
+글을 작성할 때 마다 꼭 사용하는 문법들만 간추려 글을 쓰는 순서 및 흐름대로 기술하였다. 초<br>보자라면 이 부분만 숙지해도 오늘을 보람찬 날로 만들 수 있을 것이다. 너무 쉬워 더 어려운<br> 문법을 배우고 싶으시다면 다음 Chapter인 <mark>Markdown의 기타 문법</mark>으로 넘어가시기 바란다.<br>
 
 실습은 간단하다. 마크다운 에디터를 실행한 후, 아래의 [1단계] ~ [8단계]까지 회색박스의 코드<br>를 직접 손으로 코딩하신 후, 미리보기 화면으로 어떻게 보이는지 확인하시면 된다.
 <!-- -->
@@ -217,9 +217,9 @@ __볼드로 진하게 만들다가*이탤릭으로 기울이고*다시 볼드로
 유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io>  
 유형3(동일 파일 내 `문단 이동`) : [동일파일 내 문단 이동](#markdown의-반드시-알아야-하는-문법)  
 ```
-유형1(`설명어`를 클릭하면 URL로 이동) : [TheoryDB 블로그](https://theorydb.github.io/ "마우스를 올려놓으면 말풍선이 나옵니다.")<br>
-유형2(URL 보여주고 `자동연결`) : <https://theorydb.github.io/><br>
-유형3(동일 파일 내 문단 이동) : [동일파일 내 문단 이동](#markdown-에디터-뭘-쓸까)<br>
+유형1(`설명어`를 클릭하면 URL로 이동) : <mark>[TheoryDB 블로그]</mark>(https://theorydb.github.io/ "마우스를 올려놓으면 말풍선이 나옵니다.")<br>
+유형2(URL 보여주고 `자동연결`) : <mark><https://theorydb.github.io/><br></mark>
+유형3(동일 파일 내 `문단 이동`) : <mark>[동일파일 내 문단 이동]</mark>(#markdown-에디터-뭘-쓸까)<br>
 
 >유형3 문단 매칭방법 : 제목(header)를 복사 붙여넣기 후,
 >1) 특수문자제거
@@ -336,8 +336,8 @@ py_vector.dot(torch_vector)
 ## 12단계-UML-다이어그램
 + __[4단계] `UML 다이어그램` : 순서도, 흐름도 등을 표현할 때 유용하다.__<br>
  필요시 아래 링크를 참조하기 바란다.
->- [Flow charts](http://flowchart.js.org/)
->- [Sequence diagrams](https://bramp.github.io/js-sequence-diagrams/)
+>- <mark>[Flow charts]</mark>(http://flowchart.js.org/)
+>- <mark>[Sequence diagrams]</mark>(https://bramp.github.io/js-sequence-diagrams/)
 ````
 ```mermaid
 graph TD;
@@ -367,7 +367,7 @@ graph TD;
 최대한 정답 없이 위에서 배운 문법을 이용하여 본 포스팅과 동일하게 만들어보자.<br> 성공한다면 앞으로 그 어떤 마크다운 문서 작성도 두렵지 않을 것이다.<br>
 
 > `연습문제2` 정답<br>
-> 1. [`필자의 블로그 Github`](https://github.com/theorydb/theorydb.github.io)에 접속<br>
+> 1. <mark>[`필자의 블로그 Github</mark>`](https://github.com/theorydb/theorydb.github.io)에 접속<br>
 > 2. 우측의 `Clone or download`(녹색버튼) 클릭<br>
 > 3. `/theorydb.github.io-master/_posts/` 폴더 이동<br>
 > 4. `2019-05-22-envops-blog-how-to-use-md.markdown`를 확인<br>
@@ -392,7 +392,7 @@ graph TD;
 
 + __GitHub를 이용하는 방법__
    - 필자가 자주 애용하는 방식이다.
-   - 예를 들면 `theorydb.github.io\assets\img\`의 위치에 포스트 계층과 동일하게 폴더를<br> 만들어 `포스트 제목-일련번호`의 형태로 파일을 저장한 후<br>,  https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2 와 같<br>은 방식으로 링크를 걸어 활용한다.<br>
+   - 예를 들면 `theorydb.github.io\assets\img\`의 위치에 포스트 계층과 동일하게 폴더를<br> 만들어 `포스트 제목-일련번호`의 형태로 파일을 저장한 후<br>,  <mark>https://github.com/user-attachments/assets/7123e332-31a0-4361-831d-6338bdcc9cf2 </mark>와 같<br>은 방식으로 링크를 걸어 활용한다.<br>
    - 물론, 이미지 파일 관리에 있어 노가다가 첨가되고 GitHub에 이미지를 먼저 올리지 않으<br>면 Markdown을 작성하며 실시간으로 확인할 수 없다는 불편한 점이 있다.<br>
    - 하지만 필자가 처음 블로그를 개발했을 때 가장 중요했던 목적 하나는 블로그 서비스가<br> 종료되더라도 포스트와 이미지를 개인 DB화 하여 영구 보존하는 것이었기에 큰 불만이 <br>없는 방식이다. 더불어 숙달되어 큰 불편을 느끼지 않는다.<br>
 
@@ -404,16 +404,16 @@ __이미지 만들기 막막할 때__<br>
 
 + __간단한 이미지는 `직접` 만들자__<br>
 간단한 도식이나 관계도를 정도는 쉽게 만들수 있도록 서비스를 제공하는 사이트를 추천해<br>보겠다.<br>
-   - 1.[`오토드로우`](https://www.autodraw.com/)<br>
+   - 1.<mark>[오토드로우]</mark>(https://www.autodraw.com/)<br>
 정말 자주 애용하는 등장한지 얼마 안된 따끈따끈한 사이트로 강추한다. 마우스로 대<br>충 그리면 그와 유사한 이미지를 AI가 추천하여 선택할 수 있게 해준다.<br>
    - 1. 간단한 그림을 그릴 수 있게 도와주는 사이트<br>
 + __`무료 이미지` 제공 Site__
 도저히 개인 실력으로 만들 수 없는 고급 퀄리티 이미지는 아래 무료로 제공하는 사이트를<br> 이용하자.<br>
-  - https://pixabay.com/<br>
-  - https://morguefile.com/<br>
-  - http://gratisography.com/<br>
-  - https://unsplash.com/<br>
-  - http://littlevisuals.co/<br>
+  - <mark>https://pixabay.com/<br></mark>
+  - <mark>https://morguefile.com/<br></mark>
+  - <mark>http://gratisography.com/<br></mark>
+  - <mark>https://unsplash.com/<br></mark>
+  - <mark>http://littlevisuals.co/<br></mark>
 
 __소소한 Tip 그리고 고장났을 때__<br>
 이 부분은 본 포스트에 댓글로 질문이 달릴 경우 하나씩 추가해 나갈 예정이다. 더불어 언제나<br> 통용되는 한가지 해결책을 남긴다.<br>
