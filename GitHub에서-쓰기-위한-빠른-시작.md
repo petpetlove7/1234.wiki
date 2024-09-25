@@ -39,7 +39,8 @@ Markdown을 처음 접하는 경우 "[기본 쓰기 및 서식 지정 구문](ht
 
 1. GitHub 페이지 오른쪽 위 모서리에서 프로필 사진을 클릭한 다음 __프로필__ 을 클릭합니다.<br>
 2. 프로필 추가 정보 옆에 있는 ![image](https://github.com/user-attachments/assets/ce906d14-0b4d-4329-bb14-0523b739142f) 을(를) 클릭합니다.<br>
-![image](https://github.com/user-attachments/assets/0cd71338-665b-454b-8293-f4663ee91a1d)
+![image](https://github.com/user-attachments/assets/c3d3f01c-49c1-4c2a-891d-f7cba84f814b)
+
 <!-- -->
 [처음으로](#)
 <!-- -->
