@@ -1,4 +1,4 @@
-Here is a simple footnote[1](https://github.com/petpetlove7/1234/issues/15#user-content-fn-1-8b8732954bfa113fb6c48de9b6303fba).
+[Here is a simple footnote[1](https://github.com/petpetlove7/1234/issues/15#user-content-fn-1-8b8732954bfa113fb6c48de9b6303fba).
 
 A footnote can also have multiple lines[2](https://github.com/petpetlove7/1234/issues/15#user-content-fn-2-8b8732954bfa113fb6c48de9b6303fba).
 
