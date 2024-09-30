@@ -180,7 +180,17 @@ YOUR TABLE
 
 </details>
 ```
-![image](https://github.com/user-attachments/assets/c79b5e30-a4c4-4f17-86b2-5fcb2e069217)<br>
+<details>
+<summary>My top languages</summary>
+
+| Rank | Languages |
+|-----:|-----------|
+|     1| JavaScript|
+|     2| Python    |
+|     3| SQL       |
+
+</details>
+
 <!-- -->
 [처음으로](#)
 <!-- -->
