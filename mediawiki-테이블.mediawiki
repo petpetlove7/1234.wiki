@@ -105,14 +105,14 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |
 |
 |-
-!rowspan="6"|SM-DA-002
-!rowspan="6"|사용자 권한에 맞는 기능/인터페이스 통제
+!rowspan="7"|SM-DA-002
+!rowspan="7"|사용자 권한에 맞는 기능/인터페이스 통제
 |UCSM101
 |사용자정보관리
 |SSM_1.1.1_01
 |사용자 정보관리
-!rowspan="11"|BE_MDLMgt
-!rowspan="11"|사용자 정보 관리
+!rowspan="5"|BE_MDLMgt
+!rowspan="5"|사용자 정보 관리
 |TSSM101
 |사용자정보관리
 |-
@@ -151,7 +151,11 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |
 |
 |-
-
-
+|UCSM102
+|권한관리
+|SSM_1.2.1_01
+|권한 관리
+|BE_AuthrtyMgt
+|-
 |}
 
