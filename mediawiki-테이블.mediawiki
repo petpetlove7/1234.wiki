@@ -105,14 +105,14 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |
 |
 |-
-!rowspan="5"|SM-DA-002
-!rowspan="5"|사용자 권한에 맞는 기능/인터페이스 통제
+!rowspan="6"|SM-DA-002
+!rowspan="6"|사용자 권한에 맞는 기능/인터페이스 통제
 |UCSM101
 |사용자정보관리
 |SSM_1.1.1_01
 |사용자 정보관리
-!rowspan="1"|BE_MDLMgt
-!rowspan="1"|사용자 정보 관리
+!rowspan="11"|BE_MDLMgt
+!rowspan="11"|사용자 정보 관리
 |TSSM101
 |사용자정보관리
 |-
@@ -120,5 +120,38 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |
 |SSM_1.1.1_05
 |사용자 정보 조회/변경
+|
+|
+|-
+|UCSM107
+|체계사용이력관리
+|SSM_1.1.2_01
+|체계사용이력관리
+|TSSM102
+|체계사용이력관리
+|-
+|
+|
+|SSM_1.1.2_02
+|체계사용이력백업
+|
+|
+|-
+|UCSM109
+|개인정보조회/변경
+|SSM_1.1.1_05
+|사용자 정보 조회/변경
+|TSSM101
+|사용자정보관리
+|-
+|UCSM110
+|사용자생성신청
+|SSM_1.1.1_07
+|체계 사용자 신청서 작성
+|
+|
+|-
+
+
 |}
 
