@@ -105,8 +105,8 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |
 |
 |-
-!rowspan="7"|SM-DA-002
-!rowspan="7"|사용자 권한에 맞는 기능/인터페이스 통제
+!rowspan="8"|SM-DA-002
+!rowspan="8"|사용자 권한에 맞는 기능/인터페이스 통제
 |UCSM101
 |사용자정보관리
 |SSM_1.1.1_01
@@ -155,7 +155,17 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |권한관리
 |SSM_1.2.1_01
 |권한 관리
-|BE_AuthrtyMgt
+!rowspan="5"|BE_AuthrtyMgt
+!rowspan="5"|권한관리
+|TSSM104
+|권한관리
+|-
+|
+|
+|SSM_1.2.1_02
+|권한 등록
+|TSSM105
+|사용자별 권한관리
 |-
 |}
 
