@@ -160,8 +160,8 @@
 |권한관리
 |SSM_1.2.1_01
 |권한 관리
-!rowspan="4"|BE_AuthrtyMgt
-!rowspan="4"|권한관리
+!rowspan="3"|BE_AuthrtyMgt
+!rowspan="3"|권한관리
 |TSSM104
 |권한관리
 |-
@@ -179,7 +179,22 @@
 |TSSM105
 |사용자별 권한관리
 |-
+|UCSM104
+|메뉴정보관리
+|SSM_1.2.2_01
+|메뉴 관리
+!rowspan="4"|BE_AuthrtyMgt
+!rowspan="4"|권한관리
+|TSSM106
+|메뉴정보관리-화면관리
+|-
+|
+|
+|SSM_1.2.2_02
+|메뉴 등록
+|TSSM107
+|메뉴정보관리-메뉴관리
+|-
 |}
 
 ----
-
