@@ -1,9 +1,11 @@
-https://www.mediawiki.org/wiki/Help:Tables/ko
++ https://www.mediawiki.org/wiki/Help:Tables/ko
+----
 {| 클래스="위키테이블" 스타일="마진:자동"
 |-
 |!colspan="2"|요구사항 정의서<br> 1R14a
 |사업명 : 수송정보시스템 개발 사업<br> 시스템명 : 수송정보시스템
 |-
+
 
 {| 클래스="위키테이블" 스타일="마진:자동"
 |-
@@ -193,4 +195,6 @@ https://www.mediawiki.org/wiki/Help:Tables/ko
 |메뉴정보관리-메뉴관리
 |-
 |}
+
+----
 
