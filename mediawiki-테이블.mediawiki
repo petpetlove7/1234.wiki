@@ -184,7 +184,7 @@
 |SSM_1.2.2_01
 |메뉴 관리
 !rowspan="4"|BE_AuthrtyMgt
-!rowspan="4"|권한관리
+!rowspan="4"|메뉴관리
 |TSSM106
 |메뉴정보관리-화면관리
 |-
