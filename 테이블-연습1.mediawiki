@@ -1,0 +1,29 @@
+{| 
+!colspan="6"|Shopping List
+|-
+!rowspan="2"|Bread<br>&<br>Butter
+|Pie
+|Buns
+|Danish
+!colspan="2"|Croissant
+|-
+|Cheese
+!colspan="2"|Ice cream
+|Butter
+|Yogurt
+|-
+|}
+----
+
+|Item Amount Cost
+{|
+!colspan="6"|Orange
+|-
+!colspan="3"
+|Bread
+|Butter
+|Total
+|*
+|}
+
+![image](https://github.com/user-attachments/assets/59ef250a-ef3a-4258-9fc8-b92d30f719fc)
