@@ -1,6 +1,6 @@
 === 연습문제1 === 
 ----
-<nowiki>
+<no wiki>
 {| 
 !colspan="6"|R1C1
 |-
