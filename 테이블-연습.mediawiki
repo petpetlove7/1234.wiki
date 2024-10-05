@@ -1,27 +1,28 @@
 
-
-
 {| cellpadding="10" cellspacing="0" border="1" width="100%"
 |-
-! Column 1 || Column 2 || Column 3
+| Column 1
+| Column 2  
+| Column 3
 |-
-| rowspan="2" | A
-| colspan="2" | B
+! rowspan="2" | A
+! colspan="2" | B
 |-
 | C
 | D
 |-
 | E
-| colspan="2" | F                                                                   
+! colspan="2" | F                                                                   
 |- 
-| rowspan="3" | G
+! rowspan="3" | G
 | H
 | I
 |- 
 | J
 | K
 |-
-| colspan="2" | L
+! colspan="2" | L
+|-
 |}
 ----
 
