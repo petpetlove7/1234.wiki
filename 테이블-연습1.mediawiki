@@ -668,7 +668,7 @@
 |r2c2
 |r2c3
 |r2c4
-!colspan="3"|r2c5
+!rowspan="3"|r2c5
 |-
 |r3c1
 |r3c2
