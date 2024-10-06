@@ -596,11 +596,7 @@
 |r6c2
 |r6c3
 |r6c4
-!colspan="2"|r6c5<br/>
-|-
-|r7c2
-|r7c3
-|r7c4
+!colspan="2"|r6c5
 |-
 |}
 ----
