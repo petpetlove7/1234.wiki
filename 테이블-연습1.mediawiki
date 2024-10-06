@@ -829,9 +829,9 @@
 |r3c2
 |r3c3
 |-
-!rowspan="3"|r4c1
-!rowspan="3"|r4c2
-!rowspan="3"|r4c3
+!rowspan="2"|r4c1
+!rowspan="2"|r4c2
+!rowspan="2"|r4c3
 |r4c4
 |-
 |r5c1
