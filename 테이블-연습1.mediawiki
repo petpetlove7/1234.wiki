@@ -549,8 +549,8 @@
 |}
 ```
 {|
-!rowspan="2"|r1c1
-!colspan="2"|r1c2
+!rowspan="6"|r1c1
+!colspan="6"|r1c2
 |
 |}
 ----
