@@ -575,8 +575,7 @@
 |r6c2
 |r6c3
 |r6c4
-!colspan="2"|r6c5
-!rowspan="2"|r6c5
+!rowspan="4"|r6c5
 |-
 |r7c2
 |r7c3
