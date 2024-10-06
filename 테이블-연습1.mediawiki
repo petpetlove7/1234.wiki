@@ -759,7 +759,7 @@
 |r5c3
 |r5c4
 |-
-!rowspan="3"|r6c1
+!colspan="3"|r6c1
 |r6c4
 |-
 |}
