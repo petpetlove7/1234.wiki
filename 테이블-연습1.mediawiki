@@ -501,7 +501,7 @@
 |r2c2
 |-
 |r3c1
-|r3c2
+|rf3c2
 |r3c3
 |r3c4
 |-
@@ -668,7 +668,7 @@
 |r2c2
 |r2c3
 |r2c4
-!rowspan="3"|r2c5
+!rowspan="4"|r2c5
 |-
 |r3c1
 |r3c2
