@@ -607,7 +607,7 @@
 |-
 !colspan="5"|r5c1
 |-
-|r6c2
+!colspan="5"|r6c2
 |r6c3
 |r6c4
 |-
