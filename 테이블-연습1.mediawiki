@@ -614,7 +614,7 @@
 |r7c2
 |r7c3
 |r7c4
-!colspan="5"|r5c1
+!colspan="5"
 |-
 |}
 ----
