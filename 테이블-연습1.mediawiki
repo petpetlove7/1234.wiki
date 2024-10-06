@@ -654,7 +654,7 @@
 |r3c2
 |r3c3
 |-
-!rowspan="3"|r5c1
+!colspan="3"|r5c1
 |-
 |}
 ----
