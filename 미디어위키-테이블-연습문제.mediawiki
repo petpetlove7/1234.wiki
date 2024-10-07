@@ -172,7 +172,7 @@
 ```
 {|
 |
-!rowspan="4"|r1c1
+!colspan="3"|r1c1
 |-
 |r2c1
 |r2c2
