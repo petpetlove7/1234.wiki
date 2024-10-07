@@ -837,7 +837,7 @@
 |-
 |r5c4
 |-
-|r6c1
+!rowspan="3"|r6c1
 |r6c2
 |r6c3
 !colspan="2"|r6c4
