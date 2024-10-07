@@ -239,9 +239,9 @@
 
 ```
 {|
-!rowpan="5"|r1c1
-!colpan="3"|r1c2
-!colpan="3"|r1c3
+!rowpan="3"|r1c1
+!colpan="2"|r1c2
+!colpan="2"|r1c3
 |-
 |r2c2
 |r2c3
