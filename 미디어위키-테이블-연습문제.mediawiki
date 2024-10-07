@@ -437,12 +437,13 @@
 |r6c2
 |r6c3
 |r6c4
-!colspan="3"|r7c5
+!colspan="2"|r7c5
+!colspan="2"|r7c5
 |-
 |r7c2
 |r7c3
 |r7c4
-!rwospan="3"|
+!colspan="2"|
 |-
 |}
 ----
