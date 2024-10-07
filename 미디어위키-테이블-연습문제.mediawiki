@@ -12,8 +12,8 @@
 |-
 |r3c2
 ! colspan="2"|r3c3
-|r4c4
-|r4c5
+|r3c4
+|r3c5
 |-
 |}
 ```
@@ -28,43 +28,43 @@
 |-
 |r3c2
 ! colspan="2"|r3c3
-|r4c4
-|r4c5
+|r3c4
+|r3c5
 |-
 |}
 ----
 
-==연습문제 1==
+== 연습문제 1==
 ```
 {|
-! colspan="6"|r1c1
+!colspan="6"|r1c1
 |-
-! rowspan="2"|r2c1
+!rowspan="2"|r2c1
 |r2c2
 |r2c3
 |r2c4
-! colspan="2"|r2c5
+!colspan="2"|r2c5
 |-
 |r3c2
-! colspan="2"|r3c3
-|r4c4
-|r4c5
+!colspan="2"|r3c3
+|r3c4
+|r3c5
 |-
 |}
 ```
 {|
-! colspan="6"|r1c1
+!colspan="6"|r1c1
 |-
-! rowspan="2"|r2c1
+!rowspan="2"|r2c1
 |r2c2
 |r2c3
 |r2c4
-! colspan="2"|r2c5
+!colspan="2"|r2c5
 |-
 |r3c2
-! colspan="2"|r3c3
-|r4c4
-|r4c5
+!colspan="2"|r3c3
+|r3c4
+|r3c5
 |-
 |}
 ----
