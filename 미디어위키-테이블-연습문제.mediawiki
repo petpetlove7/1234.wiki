@@ -700,7 +700,7 @@
 !rowspan="2"|r4c3
 |r4c4
 |-
-|r5c2
+|r5c4
 |-
 !rowspan="3"|r6c1
 |r6c2
