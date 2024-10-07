@@ -239,7 +239,7 @@
 
 ```
 {|
-!rowpan="3"|r1c1
+!rowpan="5"|r1c1
 !colpan="2"|r1c2
 !colpan="2"|r1c3
 |-
