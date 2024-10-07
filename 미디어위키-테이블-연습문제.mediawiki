@@ -751,7 +751,7 @@
 |-
 !colspan="2"|r5c1
 |r5c2
-|r5c3
+!colspan="2"|r5c3
 |-
 |}
 ----
