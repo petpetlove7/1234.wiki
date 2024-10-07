@@ -432,12 +432,12 @@
 |r4c6
 |-
 !colspan="5"|r5c2
-!colspan="2"|
 |-
 |r6c2
 |r6c3
 |r6c4
 !colspan="2"|r7c5
+!colspan="2"|
 |-
 |r7c2
 |r7c3
