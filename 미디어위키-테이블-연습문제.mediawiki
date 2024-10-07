@@ -1,5 +1,6 @@
-
-{| cellpadding="10" cellspacing="0" border="1" width="100%"
+연습문제 1
+```
+{|
 |-
 | Column 1
 | Column 2  
@@ -24,5 +25,20 @@
 ! colspan="2" | L
 |-
 |}
+```
+{|
+! colspan="6"|r1c1
+|-
+! rowspan="2"|r2c1
+|r2c2
+|r2c3
+|r2c4
+! colspan="2"|r2c5
+|-
+|r3c2
+! colspan="2"|r3c3
+|r4c4
+|r4c5
+|-
+|}
 ----
-
