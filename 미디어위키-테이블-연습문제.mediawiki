@@ -335,7 +335,7 @@
 {|
 !rowspan="2"|r1c1
 !colspan="2"||r1c2
-!colspan="2"|r1c3
+!rowspan="2"|r1c3
 |-
 |r2c2
 |r2c3
