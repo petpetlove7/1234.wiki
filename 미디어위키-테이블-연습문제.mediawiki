@@ -438,6 +438,7 @@
 |r6c3
 |r6c4
 !colspan="3"|r7c5
+!rowspan="3"|
 |-
 |r7c2
 |r7c3
