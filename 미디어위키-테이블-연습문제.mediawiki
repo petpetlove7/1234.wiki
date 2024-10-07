@@ -436,11 +436,11 @@
 |r6c2
 |r6c3
 |r6c4
-!rowspan="10"|r7c5
+!rowspan="6"|r7c5
 |-
 |r7c2
 |r7c3
-|r7c4
+!rowspan="6"|r7c4
 |-
 |}
 ----
