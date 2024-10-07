@@ -834,7 +834,6 @@
 !rowspan="2"|r4c2
 !rowspan="2"|r4c3
 |r4c4
-|-
 |r5c4
 |-
 !rowspan="2"|r6c1
