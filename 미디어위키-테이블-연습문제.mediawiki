@@ -936,7 +936,7 @@
 !rowspan="2"|r1c2
 !rowspan="2"|r1c3
 !colspan="2"|r1c4
-!colspan="2"|r1c5
+!colspan="4"|r1c5
 |-
 |r3c4
 |r3c5
@@ -996,7 +996,7 @@
 !rowspan="2"|r1c2
 !rowspan="2"|r1c3
 !colspan="2"|r1c4
-!colspan="2"|r1c5
+!colspan="4"|r1c5
 |-
 |r3c4
 |r3c5
