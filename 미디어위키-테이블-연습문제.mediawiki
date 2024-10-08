@@ -928,23 +928,24 @@
 |}
 ----
 
-== 연습문제 24 ==
-![24](https://github.com/user-attachments/assets/0753c0a8-f7e7-44fd-9789-51f2f57e8b72) 예제1 그림으로 보기]<br/>
-
-```
-
-```
-{|
-|
-|-
-|}
-----
-
 == 연습문제 25 ==
-![25](https://github.com/user-attachments/assets/12dc61cc-fe52-4139-90fc-81307bfc7d08) 예제1 그림으로 보기]<br/>
+![25](https://github.com/user-attachments/assets/b136242b-c14a-44c4-a15b-6fc62084ad8e) 예제1 그림으로 보기]<br/>
 ```
 ```
 {|
+|r1c1
+|r1c2
+|r1c3
+|r1c4
+|r1c5
+|-
+|r3c4
+|r3c5
+|r3c6
+|r3c7
+|r3c8
+|r3c9
+|-
 |-
 |}
 ----
