@@ -889,6 +889,7 @@
 |-
 |}
 ----
+
 == 연습문제 22 ==
 ![22](https://github.com/user-attachments/assets/8562bd2a-00ce-4a2f-9674-1a48b0694983) 예제1 그림으로 보기]<br/>
 ```
@@ -908,8 +909,6 @@
 |r3C5
 |-
 |}
-
-
 ```
 {|
 !rowspan="3"|r1c1
@@ -931,14 +930,15 @@
 
 == 연습문제 24 ==
 ![24](https://github.com/user-attachments/assets/0753c0a8-f7e7-44fd-9789-51f2f57e8b72) 예제1 그림으로 보기]<br/>
+
 ```
+
 ```
 {|
 |
 |-
 |}
 ----
-
 
 == 연습문제 25 ==
 ![25](https://github.com/user-attachments/assets/12dc61cc-fe52-4139-90fc-81307bfc7d08) 예제1 그림으로 보기]<br/>
