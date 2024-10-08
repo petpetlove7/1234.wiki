@@ -889,4 +889,11 @@
 ```
 ```
 {|
+!rowspan="2"|r1c1
+!colspan="3"|r1c2
+!colspan="3"|r1c3
+!rowspan="2"|r1c4
+|-
+|-
+|}
 ----
