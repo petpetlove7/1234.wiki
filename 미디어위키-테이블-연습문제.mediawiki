@@ -75,7 +75,7 @@
 ----
 
 == 연습문제 3 ==
-예제1 그림으로 보기]<br/>
+![3](https://github.com/user-attachments/assets/83d1c9b9-2af9-46c9-89c8-3ae1362bede4) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -129,7 +129,7 @@
 ----
 
 == 연습문제 4 ==
-예제1 그림으로 보기]<br/>
+![4](https://github.com/user-attachments/assets/bf8f1f01-5bd4-4b3c-bf2a-c31cc2cb2f3f) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -166,7 +166,7 @@
 |}
 ----
 == 연습문제 5 ==
-예제1 그림으로 보기]<br/>
+![5](https://github.com/user-attachments/assets/768c53b6-49f8-4e62-a816-9b07d1b8172c) 예제1 그림으로 보기]<br/>
 ```
 {|
 |}
@@ -177,7 +177,7 @@
 |}
 ----
 == 연습문제 6 ==
-예제1 그림으로 보기]<br/>
+![6](https://github.com/user-attachments/assets/0c894baf-796e-4c91-8fb7-a522964e44e3) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="2"|r1c1
@@ -202,7 +202,7 @@
 ----
 
 == 연습문제 7 ==
-예제1 그림으로 보기]<br/>
+![7](https://github.com/user-attachments/assets/8228908d-d8e0-4e3f-a2ef-768b902b9378) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="2"|r1c1
@@ -236,7 +236,7 @@
 |}
 ----
 == 연습문제 8 ==
-예제1 그림으로 보기]<br/>
+![8](https://github.com/user-attachments/assets/2469e2d8-0d16-4499-91d6-5cc44a8e5d2f) 예제1 그림으로 보기]<br/>
 ```
 {|
 |}
@@ -249,7 +249,7 @@
 
 
 == 연습문제 9 ==
-예제1 그림으로 보기]<br/>
+![9](https://github.com/user-attachments/assets/bcb0a7e5-1e30-4d4a-847a-3e20bff25b03) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -296,7 +296,7 @@
 |}
 ----
 == 연습문제 10 ==
-예제1 그림으로 보기]<br/>
+![10](https://github.com/user-attachments/assets/c09fc377-b1b2-430a-b5df-e36b89cec736) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -333,7 +333,7 @@
 |}
 ----
 == 연습문제 11 ==
-예제1 그림으로 보기]<br/>
+![11](https://github.com/user-attachments/assets/cd6fabf0-9315-4303-b784-05dc58568e67) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="2"|r1c1
@@ -377,7 +377,7 @@
 ----
 
 == 연습문제 12 ==
-예제1 그림으로 보기]<br/>
+![12](https://github.com/user-attachments/assets/4acc1f17-ffd0-44dd-baf6-8745b10a560e) 예제1 그림으로 보기]<br/>
 ```
 {|
 !colspan="6"|r1c1
@@ -451,7 +451,7 @@
 |}
 ----
 == 연습문제 13 ==
-예제1 그림으로 보기]<br/>
+![13](https://github.com/user-attachments/assets/057549af-99aa-4923-b4af-e637746eef95) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -486,7 +486,7 @@
 |}
 ----
 == 연습문제 14 ==
-예제1 그림으로 보기]<br/>
+![14](https://github.com/user-attachments/assets/53087bdf-ba8f-4dc3-8e51-1d41dae5465e) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -549,7 +549,7 @@
 |}
 ----
 == 연습문제 15 ==
-예제1 그림으로 보기]<br/>
+![15](https://github.com/user-attachments/assets/f336e9a4-4358-4489-a933-52c46db7c282) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -618,7 +618,7 @@
 |}
 ----
 == 연습문제 16 ==
-예제1 그림으로 보기]<br/>
+![16](https://github.com/user-attachments/assets/f2d02ee1-6ad8-4c02-bcec-ae36a2416925) 예제1 그림으로 보기]<br/>
 ```
 {|
 |r1c1
@@ -662,7 +662,7 @@
 ----
 
 == 연습문제 17 ==
-예제1 그림으로 보기]<br/>
+![17](https://github.com/user-attachments/assets/0b8351f9-bc5c-425d-8be9-281f268dccfa) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="3"|r1c1
@@ -737,7 +737,7 @@
 |}
 ----
 == 연습문제 18 ==
-예제1 그림으로 보기]<br/>
+![18](https://github.com/user-attachments/assets/bb2d54ca-9ce8-4074-8a65-52501d98bcd0) 예제1 그림으로 보기]<br/>
 ```
 {|
 !colspan="5"|r1c1
@@ -792,7 +792,7 @@
 |}
 ----
 == 연습문제 19 ==
-예제1 그림으로 보기]<br/>
+![19](https://github.com/user-attachments/assets/03443b71-0440-4487-9cd2-4e4af797da55) 예제1 그림으로 보기]<br/>
 ```
 {|
 !colspan="3"|r1c1
@@ -817,7 +817,7 @@
 |}
 ----
 == 연습문제 20 ==
-예제1 그림으로 보기]<br/>
+![20](https://github.com/user-attachments/assets/0137b210-55b8-4d25-bfad-e886f2e59d8e) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="3"|r1c1
@@ -846,7 +846,7 @@
 |}
 ----
 == 연습문제 21 ==
-예제1 그림으로 보기]<br/>
+![21](https://github.com/user-attachments/assets/7acff9e5-e1ea-43e5-ad02-9141c5e36ae6) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="4"|r1c1
@@ -886,7 +886,7 @@
 |}
 ----
 == 연습문제 22 ==
-예제1 그림으로 보기]<br/>
+![22](https://github.com/user-attachments/assets/22ce24f9-254a-40b6-be69-439c9c14bf2d) 예제1 그림으로 보기]<br/>
 ```
 {|
 !rowspan="3"|r1c1
