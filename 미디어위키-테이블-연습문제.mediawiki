@@ -921,3 +921,12 @@
 |-
 |}
 ----
+
+== 연습문제 24 ==
+![24](https://github.com/user-attachments/assets/09f32271-8af4-440b-ae8e-ed78dee09240)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
