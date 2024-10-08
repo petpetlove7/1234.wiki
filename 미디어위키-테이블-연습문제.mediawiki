@@ -891,10 +891,21 @@
 
 ```
 {|
-!rowspan="2"|r1c1
+!rowspan="3"|r1c1
 !colspan="2"|r1c2
 !colspan="2"|r1c3
 |-
+|r2C2
+|r2C3
+|r2C4
+|r2C5
+|-
+|r3C2
+|r3C3
+|r3C4
+|r3C5
+|-
+|}
 ----
 
 == 연습문제 24 ==
