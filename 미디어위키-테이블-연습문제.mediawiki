@@ -406,7 +406,7 @@
 |r6c2
 |r6c3
 |r6c4
-!colspan="2"|r7c5
+!rowspan="2"|r7c5
 |-
 |r8c2
 |r8c3
