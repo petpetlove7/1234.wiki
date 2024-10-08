@@ -930,3 +930,59 @@
 |-
 |}
 ----
+
+== 연습문제 25 ==
+![25](https://github.com/user-attachments/assets/f5a1d7c6-3a2a-4e56-8500-8dc87eee4524)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+== 연습문제 26 ==
+![26](https://github.com/user-attachments/assets/b3666a5a-a535-40cf-ab9d-5dcbba7c5086)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+== 연습문제 27 ==
+![27](https://github.com/user-attachments/assets/3e704cde-acaa-45c8-8db9-3cde497435d3)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+== 연습문제 28 ==
+![28](https://github.com/user-attachments/assets/e707735f-db14-4ec5-86a4-15cf4dfd102e)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+== 연습문제 29 ==
+![29](https://github.com/user-attachments/assets/32313e41-8505-4e17-aa67-da6a64388f26)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+== 연습문제 30 ==
+![30](https://github.com/user-attachments/assets/5053eaa5-186e-4257-a50f-0dc894a5c99a)  예제1 그림으로 보기]<br/>
+```
+```
+{|
+|-
+|}
+----
+
+
