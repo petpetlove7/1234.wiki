@@ -1055,7 +1055,18 @@
 == 연습문제 26 ==
 ![26](https://github.com/user-attachments/assets/4d0e3892-69af-4702-b099-e4c17d1b245f) 예제1 그림으로 보기]<br/>
 ```
-
+{|
+|r1c1
+|r1c2
+|r1c3
+|-
+!colspan="2"|r2c1
+|r2c2
+|-
+!colspan="2"|
+!colspan="2"|r3c2
+|-
+|}
 ```
 {|
 |r1c1
@@ -1067,6 +1078,40 @@
 |-
 !colspan="2"|
 !colspan="2"|r3c2
+|-
+|}
+----
+
+== 연습문제 27 ==
+![27](https://github.com/user-attachments/assets/0852bda7-633d-4fa1-83fe-47e3fc3159ae) 예제1 그림으로 보기]<br/>
+```
+{|
+!colspan="5"|r1c1
+|-
+!rowspan="4"|r2c1
+!colspan="4"|r2c2
+|-
+!rowspan="2"|r3c2
+!rowspan="2"|r3c3
+|r3c4
+|r3c5
+|-
+!colspan="2"|r4c4
+|-
+|}
+```
+{|
+!colspan="5"|r1c1
+|-
+!rowspan="4"|r2c1
+!colspan="4"|r2c2
+|-
+!rowspan="2"|r3c2
+!rowspan="2"|r3c3
+|r3c4
+|r3c5
+|-
+!colspan="2"|r4c4
 |-
 |}
 ----
