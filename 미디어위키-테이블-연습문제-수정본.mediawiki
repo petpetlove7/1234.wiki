@@ -35,7 +35,7 @@
 |-
 |}
 ----
-
+[[:Main Page|처음가기]]
 == 연습문제 2 ==
 ![2](https://github.com/user-attachments/assets/97a814cf-05f3-48ef-aabd-3c327b10f9a9) 예제1 그림으로 보기]<br/>
 ```
