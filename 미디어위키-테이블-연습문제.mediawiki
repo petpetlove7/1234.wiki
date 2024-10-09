@@ -1109,9 +1109,9 @@
 ```
 {|
 |rowspan="2"|r1c1
-|colspan="4"|r1c2
+|colspan="5"|r1c2
 |colspan="4"|r1c3
-|rowspan="2"|r1c4
+|colspan="2"; rowspan="2"|r1c4
 |-
 |r2c2
 |r2c3
@@ -1120,7 +1120,7 @@
 |r2c6
 |r2c7
 |r2c8
-|rowspan="2"|r2c9
+|colspan="2"; rowspan="2"|r2c9
 |-
 |r3c1
 |r3c2
@@ -1130,7 +1130,6 @@
 |r3c6
 |r3c7
 |r3c8
-|r3c9
 |r3c11
 |r3c12
 |-
@@ -1140,9 +1139,7 @@
 |r4c4
 |r4c5
 |r4c6
-|colspan="3"|r4c7
-|r4c8
-|r4c9
+|colspan="4"|r4c7
 |r4c11
 |r4c12
 |-
@@ -1264,8 +1261,8 @@
 |r4c5
 |r4c6
 |r4c7
-|r4c11
-|r4c12
+|r4c8
+|r4c9
 |-
 |r5c3
 |r5c4
@@ -1324,8 +1321,8 @@
 |r4c5
 |r4c6
 |r4c7
-|r4c11
-|r4c12
+|r4c8
+|r4c9
 |-
 |r5c3
 |r5c4
