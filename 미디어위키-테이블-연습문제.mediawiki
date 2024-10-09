@@ -1339,7 +1339,7 @@
 !colspan="3"|r3c1
 !colspan="2"|r3c2
 |-
-!rowspan="2"|r4c2
+!rowspan="2"|r4c1
 |-
 |r5c2
 |-
