@@ -1288,5 +1288,13 @@
 !colspan="3"|r3c1
 !colspan="2"|r3c2
 |-
+!rowspan="2"|r4c2
+|-
+|r5c2
+|-
+!rowspan="3"|r6c1
+|r6c2
+!rowspan="3"|r6c3
+|-
 |}
 ----
