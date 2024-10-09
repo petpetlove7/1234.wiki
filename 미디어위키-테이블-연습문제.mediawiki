@@ -1580,3 +1580,18 @@
 |-
 |}
 ----
+
+== 연습문제 30 ==
+![30](https://github.com/user-attachments/assets/ebd02236-c7d2-47c2-a620-24f8ab753d57)
+```
+```
+{|
+|rowspan="3"|r1c1
+|colspan="2"|r1c2
+|rowspan="2"|r1c3
+|rowspan="3"|r1c4
+|rowspan="3"|r1c5
+|-
+|-
+|}
+----
