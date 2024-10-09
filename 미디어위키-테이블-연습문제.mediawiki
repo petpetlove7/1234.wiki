@@ -1031,20 +1031,6 @@
 |-
 |}
 ----
-== 연습문제 24 ==
-![24](https://github.com/user-attachments/assets/b756c4c4-391f-4e51-be93-573ee1c6b4f2) 예제1 그림으로 보기]<br/>
-
-```
-
-```
-{|
-!rowspan="2"|r1c1
-!colspan="4"|r1c2
-!colspan="4"|r1c3
-!rowspan="2"|r1c4
-|-
-|}
-----
 
 == 연습문제 25 ==
 ![25](https://github.com/user-attachments/assets/b136242b-c14a-44c4-a15b-6fc62084ad8e) 예제1 그림으로 보기]<br/>
