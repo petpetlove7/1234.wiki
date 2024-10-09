@@ -1140,7 +1140,7 @@
 |r4c4
 |r4c5
 |r4c6
-|colspan="4"|r4c7
+|colspan="3"|r4c7
 |r4c8
 |r4c9
 |r4c11
@@ -1204,7 +1204,7 @@
 |r4c4
 |r4c5
 |r4c6
-|colspan="4"|r4c7
+|colspan="3"|r4c7
 |r4c8
 |r4c9
 |r4c11
@@ -1267,8 +1267,8 @@
 |r4c5
 |r4c6
 |r4c7
-|r4c8
-|r4c9
+|r4c11
+|r4c12
 |-
 |r5c3
 |r5c4
@@ -1327,8 +1327,8 @@
 |r4c5
 |r4c6
 |r4c7
-|r4c8
-|r4c9
+|r4c11
+|r4c12
 |-
 |r5c3
 |r5c4
