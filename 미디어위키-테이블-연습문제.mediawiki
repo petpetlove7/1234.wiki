@@ -4,7 +4,8 @@
 ![1](https://github.com/user-attachments/assets/bee41aa6-33aa-42fb-ab67-8839e74a635b) 예제1 그림으로 보기]<br/>
 ```
 {|
-|colspan="5"|r1c1
+|colspan="6"|r1c1
+|-
 |rowspan="2"|r2c1
 |r2c2
 |r2c3
@@ -19,7 +20,8 @@
 |}
 ```
 {|
-|colspan="5"|r1c1
+|colspan="6"|r1c1
+|-
 |rowspan="2"|r2c1
 |r2c2
 |r2c3
