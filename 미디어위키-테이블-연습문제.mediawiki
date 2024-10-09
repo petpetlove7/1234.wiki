@@ -1296,7 +1296,7 @@
 ```
 {|
 |rowspan="2"|r1c1
-|rowspan="2"|r1c2
+|colspan="2";|rowspan="2"|r1c2
 |rowspan="2"|
 |r1c3
 |r1c4
