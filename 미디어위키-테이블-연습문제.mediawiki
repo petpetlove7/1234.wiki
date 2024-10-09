@@ -1360,7 +1360,7 @@
 |r10c1
 !rowspan="4"|r10c2
 |r10c3
-!rowspan="4"|r10c4
+!rowspan="3"|r10c4
 |-
 |r11c1
 !rowspan="3"|r11c3
