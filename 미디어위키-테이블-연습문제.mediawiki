@@ -174,8 +174,8 @@
 !colspan="2"|r2c2
 |-
 |r3c1
-!colspan="2"|r3c2
-!colspan="2"|r3c3
+!colspan="2"|r3c2&nbsp;
+!colspan="2"|r3c3&nbsp;
 |-
 |r4c1
 |r4c2
