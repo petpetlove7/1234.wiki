@@ -170,14 +170,12 @@
 {|
 !colspan="4"|r1c1
 |-
-|r2c1
-|r2c2
+!colspan="2"|r2c1
+!colspan="2"|r2c2
 |-
 |r3c1
-|
-|r3c2
-|
-|r3c3
+!colspan="2"|r3c2
+!colspan="2"|r3c3
 |-
 |r4c1
 |r4c2
@@ -193,7 +191,7 @@
 !colspan="2"|r2c2
 |-
 |r3c1
-|r3c2
+!colspan="2"|r3c2
 !colspan="2"|r3c3
 |-
 |r4c1
