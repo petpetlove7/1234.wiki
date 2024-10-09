@@ -1173,8 +1173,8 @@
 ```
 {|
 |rowspan="2"|r1c1
-|colspan="4"|r1c2
-|colspan="4"|r1c3
+|colspan="5"|r1c2
+|colspan="5"|r1c3
 |rowspan="2"|r1c4
 |-
 |r2c2
@@ -1204,7 +1204,7 @@
 |r4c4
 |r4c5
 |r4c6
-|colspan="2"|r4c7
+|colspan="3"|r4c7
 |
 |r4c11
 |r4c12
