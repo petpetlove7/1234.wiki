@@ -1361,7 +1361,7 @@
 !rowspan="4"|r10c2
 |r10c3
 |r10c4
-|r10c5
+!rowspan="4"|r10c5
 |-
 |r11c1
 !rowspan="3"|r11c3
