@@ -16,10 +16,10 @@
 
 == 2. 상위 요구사항 ==
 : {|
-|align="center"|'''식별자'''&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-|align="center"|'''상위<br>요구사항명'''&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-|align="center"|'''설명'''&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-|align="center"|'''관련근거'''&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+|align="center"|'''식별자'''
+|align="center"|'''상위<br>요구사항명'''
+|align="center"|'''설명'''
+|align="center"|'''관련근거'''
 |-
 |align="center"|WS-UA-001
 |align="center"|운전자력관리
