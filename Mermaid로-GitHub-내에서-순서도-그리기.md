@@ -7,6 +7,7 @@
 + [머메이드로 그릴 수 있는 것들](#머메이드로-그릴-수-있는-것들)
 + [플로우 차트 (Flow Chart)](#플로우-차트-Flow-Chart)
 + [시퀀스 다이어그램 (Sequence Diagram)](#시퀀스-다이어그램-Sequence-Diagram)
++ [클래스 다이어그램 (Class Diagram)](#클래스-다이어그램-Class-Diagram)
 + [머메이드로 플로우차트](#머메이드로-플로우차트)
 ---
 # 머메이드란?
@@ -29,7 +30,7 @@
 # 머메이드로 그릴 수 있는 것들
 머메이드가 지원하는 차트와 다이어그램의 예시를 살펴 보겠습니다. 코드에 대해서는 뒤에서 상세히 살펴보도록 하겠습니다.
 
-# 플로우 차트 (Flow Chart
+# 플로우 차트 (Flow Chart)
 특정 대상의 행동의 흐름을 기록하기 좋습니다.
 ````
 ```mermaid
@@ -71,11 +72,34 @@ graph TB;
 	    B->>+A: 여기
 	    A->>-B: 고마워
 ```
-
 <!-- -->
 [처음으로](#)
 <!-- -->
 ----
+# 클래스 다이어그램 (Class Diagram)
+여러가지 주제를 그룹짓거나 나눌 때 사용할 수 있습니다.
+
+```mermaid
+classDiagram
+    JavaScript_Types <-- Apple
+    JavaScript_Types <-- 5
+    JavaScript_Types <-- True
+    JavaScript_Types : String
+    JavaScript_Types : Number
+    JavaScript_Types : Boolean
+    class Apple{
+      String
+         }
+    class 5{
+      Number
+         }
+    class True{
+      Boolean
+         }
+```
+<!-- -->
+[처음으로](#)
+<!-- -->
 
 # 머메이드로 플로우차트
 
