@@ -17,3 +17,36 @@ flowchart LR
 		G -->  H(물이 완전히 끊으면 면과 파를 넣는다.)
 		I -->  J((쫄깃한 면을 원하는가?))
 ```
+
+
+
+
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "ID": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+              [-90,35],
+              [-90,30],
+              [-85,30],
+              [-85,35],
+              [-90,35]
+          ]
+        ]
+      }
+    }
+  ]
+}
+```
+
+
