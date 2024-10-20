@@ -13,12 +13,12 @@
 머메이드는 텍스트와 코드를 통해 __다이어그램 또는 차트와 같이 데이터를 시각화__ 할 수 있도록 도와주는, __자바스크립트 기반의 도구__ 입니다. 서비<br>스 개발 시 필요한 데이터, 서비스의 구조나 흐름을 작성할때 사용할 수 있습니다.
 
 머메이드는 고유의 문법을 사용하는 데요, 마크다운을 이미 알고 있다면, 그리고 
-공식 가이드
+[공식 가이드](https://mermaid-js.github.io/mermaid/#/)
 를 참고 한다면 금방 배울 수 있습니다.
 
 아래 서비스에서 라이브로 코드를 확인할 수 있습니다.
 
-Online FlowChart & Diagrams Editor - Mermaid Live Editor
+[Online FlowChart & Diagrams Editor - Mermaid Live Editor](https://mermaid.live/)
 <!-- -->
 [처음으로](#)
 <!-- -->
@@ -94,28 +94,4 @@ A -->|없다| K(라면을 사러간다)
 	M -->N(집에 간다)
 	N -->A
 ```
----
-
----
-
-````
-Here is a simple flow chart:
-
-```mermaid
-graph TB;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-````
-Here is a simple flow chart:
-
-```mermaid
-graph TB;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
----
+----
