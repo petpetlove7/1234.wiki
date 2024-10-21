@@ -8,7 +8,11 @@
 + [플로우 차트 (Flow Chart)](#플로우-차트-Flow-Chart)
 + [시퀀스 다이어그램 (Sequence Diagram)](#시퀀스-다이어그램-Sequence-Diagram)
 + [클래스 다이어그램 (Class Diagram)](#클래스-다이어그램-Class-Diagram)
-+ [머메이드로 플로우차트](#머메이드로-플로우차트)
++ [상태 다이어그램 (State Diagram)](#상태-다이어그램-State-Diagram)
++ [간트 차트 (Gantt Chart)](#간트-차트-Gantt-Chart)
++ [파이 차트 (Pie Chart)](#파이-차트-Pie-Chart)
++ [ER 다이어그램 (ER Diagram)](#ER-다이어그램-ER-Diagram)
++ [고객 여정 다이어그램 (User Journey)](#고객-여정-다이어그램-User-Journey)
 ---
 # 머메이드란?
 이전엔 표, 차트, 다이어그램등을 그릴 때 유료 도구인 Visio나 파워포인트로 직접 그려 이미지를 추가했다면, 최근 깃에서 지원하는 머메이드라는 도구를 활용해 차트를 더욱 쉽고 빠르게 코드로 작성할 수 있게 되었습니다.
@@ -116,11 +120,52 @@ classDiagram
       Boolean
          }
 ```
+<!-- -->
+[처음으로](#)
+<!-- -->
+
+# 상태 다이어그램 (State Diagram)
+여러가지 주제를 그룹짓거나 나눌 때 사용할 수 있습니다.
+
+```mermaid
+stateDiagram-v2
+```
+<!-- -->
+[처음으로](#)
+<!-- -->
+
+# 간트 차트 (Gantt Chart)
+프로젝트 관련 일정을 정리하기 좋은 차트입니다.
 
 <!-- -->
 [처음으로](#)
 <!-- -->
 
+# 파이 차트 (Pie Chart)
+특정 주제 및 데이터이 점유율이나 수치를 기록할 때 사용할 수 있습니다.
+
+<!-- -->
+[처음으로](#)
+<!-- -->
+
+# ER 다이어그램 (ER Diagram)
+개체와 개체간의 관계를 표현할때 사용 할 수 있습니다. 해당 다이어그램은 한글 지원이 되지 않습니다.
+<!-- -->
+[처음으로](#)
+<!-- -->
+
+
+
+# 고객 여정 다이어그램 (User Journey)
+특정 서비스를 사용하는 유저의 행동을 세부적으로 기록할 때 사용할 수 있습니다.
+
+<!-- -->
+[처음으로](#)
+<!-- -->
+위의 다이어그램과 차트는 
+[머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
+에서 직접 테스트 해 볼 수 있습니다.
+----
 # 머메이드로 플로우차트
 
 머메이드는 마크다운에 직접 사용할 수 있습니다. 먼저 머메이드 테스트를 위한 레파지토리를 생성한 후, 리드미 마크다운 파일에 직접 사용해보<br>겠습니다.
