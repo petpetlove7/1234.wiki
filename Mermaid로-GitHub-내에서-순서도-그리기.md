@@ -78,7 +78,7 @@ graph TB;
 ----
 # 클래스 다이어그램 (Class Diagram)
 여러가지 주제를 그룹짓거나 나눌 때 사용할 수 있습니다.
-
+````
 ```mermaid
 classDiagram
     JavaScript_Types <-- Apple
@@ -97,6 +97,26 @@ classDiagram
       Boolean
          }
 ```
+````
+```mermaid
+classDiagram
+    JavaScript_Types <-- Apple
+    JavaScript_Types <-- 5
+    JavaScript_Types <-- True
+    JavaScript_Types : String
+    JavaScript_Types : Number
+    JavaScript_Types : Boolean
+    class Apple{
+      String
+         }
+    class 5{
+      Number
+         }
+    class True{
+      Boolean
+         }
+```
+
 <!-- -->
 [처음으로](#)
 <!-- -->
