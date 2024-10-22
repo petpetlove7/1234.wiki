@@ -81,6 +81,7 @@ graph TB;
 [처음으로](#)
 <!-- -->
 ----
+
 # 클래스 다이어그램 (Class Diagram)
 여러가지 주제를 그룹짓거나 나눌 때 사용할 수 있습니다.
 ````
@@ -125,6 +126,7 @@ classDiagram
 [처음으로](#)
 <!-- -->
 ----
+
 # 상태 다이어그램 (State Diagram)
 여러가지 주제를 그룹짓거나 나눌 때 사용할 수 있습니다.
 ````
@@ -153,6 +155,7 @@ classDiagram
 [처음으로](#)
 <!-- -->
 ----
+
 # 간트 차트 (Gantt Chart)
 프로젝트 관련 일정을 정리하기 좋은 차트입니다.
 
@@ -170,6 +173,7 @@ classDiagram
 [처음으로](#)
 <!-- -->
 ----
+
 # 파이 차트 (Pie Chart)
 특정 주제 및 데이터이 점유율이나 수치를 기록할 때 사용할 수 있습니다.
 ````
@@ -190,7 +194,6 @@ classDiagram
 [처음으로](#)
 <!-- -->
 ----
-
 
 # ER 다이어그램 (ER Diagram)
 개체와 개체간의 관계를 표현할때 사용 할 수 있습니다. 해당 다이어그램은 한글 지원이 되지 않습니다.
@@ -220,10 +223,11 @@ classDiagram
 <!-- -->
 [처음으로](#)
 <!-- -->
-위의 다이어그램과 차트는 
-[머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
+
+위의 다이어그램과 차트는 [머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
 에서 직접 테스트 해 볼 수 있습니다.
 ----
+
 # 머메이드로 플로우차트
 
 머메이드는 마크다운에 직접 사용할 수 있습니다. 먼저 머메이드 테스트를 위한 레파지토리를 생성한 후, 리드미 마크다운 파일에 직접 사용해보<br>겠습니다.
