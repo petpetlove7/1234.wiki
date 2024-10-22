@@ -205,12 +205,13 @@ classDiagram
 
 # 고객 여정 다이어그램 (User Journey)
 특정 서비스를 사용하는 유저의 행동을 세부적으로 기록할 때 사용할 수 있습니다.
+
+위의 다이어그램과 차트는 
+[머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
+에서 직접 테스트 해 볼 수 있습니다.
 <!-- -->
 [처음으로](#)
 <!-- -->
-
-위의 다이어그램과 차트는 [머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
-에서 직접 테스트 해 볼 수 있습니다.
 ----
 
 # 머메이드로 플로우차트
