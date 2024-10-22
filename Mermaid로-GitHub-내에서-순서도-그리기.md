@@ -161,14 +161,27 @@ classDiagram
 
 # 간트 차트 (Gantt Chart)
 프로젝트 관련 일정을 정리하기 좋은 차트입니다.
+````
 ```mermaid
-		gantt
-	    title 하루 일과
-	    dateFormat  HH-MM
-	    axisFormat %H:%M
-	    하루시작 : milestone, m1, 17:49,2min
-	    할일1 : 60min
-	    할일2 : 30min
+    gantt
+    title 하루 일과
+    dateFormat  HH:mm
+    axisFormat %H:%M
+    section Schedule
+    하루시작: milestone, 17:49, 2min
+    할일1 : 17:51, 60min
+    할일2 : 18:51, 30min
+```
+````
+```mermaid
+    gantt
+    title 하루 일과
+    dateFormat  HH:mm
+    axisFormat %H:%M
+    section Schedule
+    하루시작: milestone, 17:49, 2min
+    할일1 : 17:51, 60min
+    할일2 : 18:51, 30min
 ```
 <!-- -->
 [처음으로](#)
