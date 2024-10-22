@@ -14,6 +14,7 @@
 + [파이 차트 (Pie Chart)](#파이-차트-Pie-Chart)
 + [ER 다이어그램 (ER Diagram)](#ER-다이어그램-ER-Diagram)
 + [고객 여정 다이어그램 (User Journey)](#고객-여정-다이어그램-User-Journey)
++ [머메이드로 플로우차트 만들어 보기](#머메이드로-플로우차트-만들어-보기)
 ---
 # 머메이드란?
 이전엔 표, 차트, 다이어그램등을 그릴 때 유료 도구인 Visio나 파워포인트로 직접 그려 이미지를 추가했다면, 최근 깃에서 지원하는 머메이드라는 도구를 활용해 차트를 더욱 쉽고 빠르게 코드로 작성할 수 있게 되었습니다.
@@ -156,6 +157,7 @@ classDiagram
 프로젝트 관련 일정을 정리하기 좋은 차트입니다.
 
 ```mermaid
+
 		gantt
 	    title 하루 일과
 	    dateFormat  HH-MM
@@ -163,7 +165,7 @@ classDiagram
 	    하루시작 : milestone, m1, 17:49,2min
 	    할일1 : 60min
 	    할일2 : 30min
-```
+
 <!-- -->
 [처음으로](#)
 <!-- -->
@@ -188,12 +190,28 @@ classDiagram
 [처음으로](#)
 <!-- -->
 ----
+
+
 # ER 다이어그램 (ER Diagram)
 개체와 개체간의 관계를 표현할때 사용 할 수 있습니다. 해당 다이어그램은 한글 지원이 되지 않습니다.
+
+````
+```mermaid
+		erDiagram
+       CUSTOMER ||--o{ ORDER : makes
+       CUSTOMER ||--o{ PAYMENT : makes
+       ORDER ||--o{ ITEM : prepared
+```
+````
+```mermaid
+		erDiagram
+       CUSTOMER ||--o{ ORDER : makes
+       CUSTOMER ||--o{ PAYMENT : makes
+       ORDER ||--o{ ITEM : prepared
+```
 <!-- -->
 [처음으로](#)
 <!-- -->
-
 ----
 
 # 고객 여정 다이어그램 (User Journey)
