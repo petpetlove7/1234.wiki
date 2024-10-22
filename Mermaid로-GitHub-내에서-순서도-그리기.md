@@ -167,10 +167,9 @@ classDiagram
     title 하루 일과
     dateFormat  HH:mm
     axisFormat %H:%M
-    section Schedule
-    하루시작: milestone, 17:49, 2min
-    할일1 : 17:51, 60min
-    할일2 : 18:51, 30min
+    하루시작:milestone, 17:49, 2m
+    할일1 : 17:51, 60m
+    할일2 : 18:51, 30m
 ```
 ````
 ```mermaid
@@ -178,10 +177,9 @@ classDiagram
     title 하루 일과
     dateFormat  HH:mm
     axisFormat %H:%M
-    section Schedule
-    하루시작: milestone, 17:49, 2min
-    할일1 : 17:51, 60min
-    할일2 : 18:51, 30min
+    하루시작:milestone, 17:49, 2m
+    할일1 : 17:51, 60m
+    할일2 : 18:51, 30m
 ```
 <!-- -->
 [처음으로](#)
