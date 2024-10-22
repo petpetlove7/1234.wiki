@@ -1,5 +1,6 @@
  ## 참고자료
 + https://www.books.weniv.co.kr/github/chapter03/03-4<br>
++ https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams<br>
 <!-- -->
 ---
 # 목차
@@ -153,9 +154,15 @@ classDiagram
 ----
 # 간트 차트 (Gantt Chart)
 프로젝트 관련 일정을 정리하기 좋은 차트입니다.
+
 ```mermaid
-		Gantt
-		title 하루 일과
+		gantt
+	    title 하루 일과
+	    dateFormat  HH-MM
+	    axisFormat %H:%M
+	    하루시작 : milestone, m1, 17:49,2min
+	    할일1 : 60min
+	    할일2 : 30min
 ```
 <!-- -->
 [처음으로](#)
