@@ -159,6 +159,21 @@ classDiagram
 <!-- -->
 ----
 
+# 간트 차트 (Gantt Chart)
+프로젝트 관련 일정을 정리하기 좋은 차트입니다.
+```mermaid
+		gantt
+	    title 하루 일과
+	    dateFormat  HH-MM
+	    axisFormat %H:%M
+	    하루시작 : milestone, m1, 17:49,2min
+	    할일1 : 60min
+	    할일2 : 30min
+```
+<!-- -->
+[처음으로](#)
+<!-- -->
+----
 # 파이 차트 (Pie Chart)
 특정 주제 및 데이터이 점유율이나 수치를 기록할 때 사용할 수 있습니다.
 
@@ -205,7 +220,32 @@ classDiagram
 
 # 고객 여정 다이어그램 (User Journey)
 특정 서비스를 사용하는 유저의 행동을 세부적으로 기록할 때 사용할 수 있습니다.
+````
+```mermaid
 
+		journey
+	    title 오늘 하루 회고
+	    section 오전
+	      커피 마시기: 7: 나
+	      회의 참석: 4: 나
+	      피드백: 4: 나, 팀장님
+	    section 오후
+	      점심 후 커피: 6: 나
+	      업무: 3: 나
+```
+````
+```mermaid
+
+		journey
+	    title 오늘 하루 회고
+	    section 오전
+	      커피 마시기: 7: 나
+	      회의 참석: 4: 나
+	      피드백: 4: 나, 팀장님
+	    section 오후
+	      점심 후 커피: 6: 나
+	      업무: 3: 나
+```
 위의 다이어그램과 차트는 
 [머메이드 라이브 에디터](https://mermaid-js.github.io/mermaid-live-editor/edit#pako:eNpVj81qw0AMhF9F6JRA_AI-FBI7OQVSSOjF64Pwyt0l3h8WmVBsv3s3NYFUJ2m-GRhN2AXNWOJ3omjgVisPefbNvoWi-Ji_ZjhsrgNz3K7k8JShms4s4BjEWH9fVlT9JS6eZ6ibM0UJsX0nt0eY4djYTxM8_ycmcU6dmp7KnoqOElSUWtyh4-TI6lxwegYUimHHCsu8au5pHESh8ku2jlGT8FFbCQlLSSPvkEYJ1x_fve7VU1vK77pVXH4B3FJSeQ)
 에서 직접 테스트 해 볼 수 있습니다.
