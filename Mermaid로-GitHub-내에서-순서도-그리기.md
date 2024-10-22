@@ -1,6 +1,7 @@
  ## 참고자료
 + https://www.books.weniv.co.kr/github/chapter03/03-4<br>
 + https://docs.github.com/ko/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams#creating-mermaid-diagrams<br>
++ https://mermaid.js.org/syntax/gantt.html<br>
 <!-- -->
 ---
 # 목차
