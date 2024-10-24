@@ -1,11 +1,10 @@
 ```mermaid
 gantt
-    title 분기가 포함된 프로젝트 일정
+    title 페루 사이버보안 실습장 구축 및 운용
     dateFormat  YYYY-MM-DD
-    section 1분기
-    작업 A              :a1, 2024-11-01, 30d
-    작업 B              :after a1, 20d
-    작업 C              :2024-12-15, 15d
+    section 계약체결
+    계약체결              :a1, 2024-11-01, 30d
+    사업수행계획 보고      :after, 2024-12-15, 15d
 
     section 2분기
     작업 D              :2024-11-01, 25d
