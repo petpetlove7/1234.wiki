@@ -1,7 +1,7 @@
 ````
 ```mermaid
 gantt
-    dateFormat  YYYY-MMMM-DD
+    dateFormat  YYYY-MMM-DD
     title       Adding GANTT diagram functionality to mermaid
     excludes    weekends
     %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
@@ -34,7 +34,7 @@ gantt
 ````
 ```mermaid
 gantt
-    dateFormat  YY-MM-DD
+    dateFormat MM-DD-YYYY
     title       Adding GANTT diagram functionality to mermaid
     excludes    weekends
     %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
