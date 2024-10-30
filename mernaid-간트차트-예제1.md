@@ -16,7 +16,6 @@ gantt
     dateFormat YY-MM
     axisFormat %y-%m
     tickInterval 1month
-    tickInterval 1hour
     section Issue19062
     71   : 14-01, 16-11
     section Issue19401
