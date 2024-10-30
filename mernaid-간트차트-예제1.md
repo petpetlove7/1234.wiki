@@ -45,10 +45,10 @@ gantt
     tickInterval 2month
     section Issue19062
     71   : 14-01, 17-12
-    36   : 14-06, 17-12
+    36   : 14-07, 17-12
     section Issue19401
     71   : 14-01, 17-12
-    36   : 14-06, 17-12
+    36   : 14-07, 17-12
 ```
 ````
 ```mermaid
@@ -56,13 +56,13 @@ gantt
     title Git Issues - days since last update
     dateFormat YY-MM
     axisFormat %y-%m
-    tickInterval 2month
+    tickInterval 3month
     section Issue19062
     71   : 14-01, 17-12
     36   : 14-06, 17-12
     section Issue19401
     71   : 14-01, 17-12
-    36   : 14-06, 17-12
+    36   : 14-07, 17-12
 ```
 ````
 ```mermaid
@@ -73,22 +73,8 @@ gantt
     tickInterval 3month
     section Issue19062
     71   : 14-01, 18-12
-    36   : 14-06, 18-12
+    36   : 14-07, 18-12
     section Issue19401
     71   : 14-01, 18-12
-    36   : 14-06, 18-12
-```
-````
-```mermaid
-gantt
-    title Git Issues - days since last update
-    dateFormat YY-MM
-    axisFormat %y-%m
-    tickInterval 4month
-    section Issue19062
-    71   : 14-01, 18-12
-    36   : 14-06, 18-12
-    section Issue19401
-    71   : 14-01, 18-12
-    36   : 14-06, 18-12
+    36   : 14-07, 18-12
 ```
