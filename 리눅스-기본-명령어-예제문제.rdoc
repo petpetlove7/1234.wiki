@@ -107,6 +107,9 @@ pwd 했을때 아래의 디렉토리가 되게 하자.
 
 # 문제11
 <mark>/home/phs/bigdata 밑에 /test01/test02/test03/test04/test05</mark> 디렉토리 생성하자
+
+![image](https://github.com/user-attachments/assets/46767aea-506b-4470-8035-6f63000eb0f4)
+
 <!-- -->
 [처음으로](#)
 <!-- -->
