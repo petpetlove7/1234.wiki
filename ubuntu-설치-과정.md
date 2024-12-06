@@ -1,4 +1,3 @@
-https://d2.sddts.cn/download/ubuntu/24.04/ubuntu-24.04.ova
 
 ubuntu osi
 
